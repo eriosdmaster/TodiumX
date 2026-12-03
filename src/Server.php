@@ -92,9 +92,6 @@ use pocketmine\plugin\ScriptPluginLoader;
 use pocketmine\promise\Promise;
 use pocketmine\promise\PromiseResolver;
 use pocketmine\behaviorpacks\BehaviorPackManager;
-use pocketmine\customcontent\CustomBlockManager;
-use pocketmine\customcontent\CustomContentPackGenerator;
-use pocketmine\customcontent\CustomItemManager;
 use pocketmine\behaviorpacks\script\ScriptModuleRegistry;
 use pocketmine\behaviorpacks\script\ScriptRuntimeManager;
 use pocketmine\event\behaviorpack\BehaviorPackLoadEvent;
@@ -276,10 +273,6 @@ class Server{
 	private ResourcePackManager $resourceManager;
 
 	private ?NetherNetInterface $netherNetInterface = null;
-
-	private CustomItemManager $customItemManager;
-	private CustomBlockManager $customBlockManager;
-	private int $nextCustomItemNumericId = 10000;
 
 	private BehaviorPackManager $behaviorPackManager;
 
@@ -485,21 +478,6 @@ class Server{
 	 */
 	public function getScriptRuntimeManager() : ScriptRuntimeManager{
 		return $this->scriptRuntimeManager;
-	}
-
-	/**
-	 * Returns the registry for server-defined custom items.
-	 * Plugins should register definitions during startup; they take effect once the custom content is finalized.
-	 */
-	public function getCustomItemManager() : CustomItemManager{
-		return $this->customItemManager;
-	}
-
-	/**
-	 * Returns the registry for server-defined custom blocks.
-	 */
-	public function getCustomBlockManager() : CustomBlockManager{
-		return $this->customBlockManager;
 	}
 
 	public function getWorldManager() : WorldManager{
@@ -1071,8 +1049,6 @@ class Server{
 
 			$this->behaviorPackManager = new BehaviorPackManager(Path::join($this->dataPath, "behavior_packs"), $this->logger);
 			$this->scriptRuntimeManager = new ScriptRuntimeManager(ScriptModuleRegistry::default(), $this->logger);
-			$this->customItemManager = new CustomItemManager($this->logger);
-			$this->customBlockManager = new CustomBlockManager($this->logger);
 
 			$pluginGraylist = null;
 			$graylistFile = Path::join($this->dataPath, "plugin_list.yml");
@@ -1129,7 +1105,6 @@ class Server{
 				return;
 			}
 
-			$this->finalizeCustomContent();
 			$this->initBehaviorPackScripts();
 
 			if(!$this->startupPrepareWorlds()){
@@ -1947,33 +1922,6 @@ class Server{
 			" | Load " . $this->getTickUsageAverage() . "%\x07";
 
 		Timings::$titleTick->stopTiming();
-	}
-
-	/**
-	 * Locks in the custom blocks and items registered by plugins and generates the behavior pack that carries
-	 * their definitions to clients. Must run after plugins are enabled and before any player can join.
-	 */
-	private function finalizeCustomContent() : void{
-		$this->customItemManager->finalize(function() : int{
-			return $this->nextCustomItemNumericId++;
-		});
-		$this->customBlockManager->finalize(function() : int{
-			return $this->nextCustomItemNumericId++;
-		});
-
-		try{
-			$pack = CustomContentPackGenerator::generate(
-				Path::join($this->dataPath, "behavior_packs", ".cache", "todiumx_custom_content"),
-				Path::join($this->dataPath, "behavior_packs", ".cache", "packs"),
-				$this->customBlockManager->getAll(),
-				$this->customItemManager->getAll()
-			);
-			if($pack !== null){
-				$this->behaviorPackManager->registerDynamicPack($pack);
-			}
-		}catch(\Throwable $e){
-			$this->logger->error("Could not generate the custom content behavior pack: " . $e->getMessage());
-		}
 	}
 
 	/**

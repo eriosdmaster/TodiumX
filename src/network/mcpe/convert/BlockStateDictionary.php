@@ -55,9 +55,6 @@ final class BlockStateDictionary{
 	 */
 	private ?array $idMetaToStateIdLookupCache = null;
 
-	/** @var list<BlockPaletteEntry>|null */
-	private ?array $paletteCache = null;
-
 	/**
 	 * @param BlockStateDictionaryEntry[] $states
 	 *
@@ -108,46 +105,6 @@ final class BlockStateDictionary{
 		return $this->idMetaToStateIdLookupCache;
 	}
 
-	/**
-	 * Appends a new block state (used for custom blocks). The returned ID is the network runtime ID and is chosen
-	 * so that it matches the entry's index in the palette sent to clients.
-	 *
-	 * @throws \InvalidArgumentException if the exact state is already registered
-	 */
-	public function addState(BlockStateData $data) : int{
-		$name = $data->getName();
-		$entry = new BlockStateDictionaryEntry($name, $data->getStates(), 0);
-		$rawProperties = $entry->getRawStateProperties();
-
-		$existing = $this->stateDataToStateIdLookup[$name] ?? null;
-		if(is_int($existing)){
-			if($rawProperties === ""){
-				throw new \InvalidArgumentException("Block state \"$name\" is already registered");
-			}
-			$this->stateDataToStateIdLookup[$name] = ["" => $existing, $rawProperties => 0];
-		}elseif(is_array($existing) && isset($existing[$rawProperties])){
-			throw new \InvalidArgumentException("Block state \"$name\" with these properties is already registered");
-		}
-
-		$stateId = count($this->states);
-		$this->states[] = $entry;
-		if(is_int($existing)){
-			/** @var array<string, int> $lookup */
-			$lookup = $this->stateDataToStateIdLookup[$name];
-			$lookup[$rawProperties] = $stateId;
-			$this->stateDataToStateIdLookup[$name] = $lookup;
-		}elseif(is_array($existing)){
-			$existing[$rawProperties] = $stateId;
-			$this->stateDataToStateIdLookup[$name] = $existing;
-		}else{
-			$this->stateDataToStateIdLookup[$name] = $stateId;
-		}
-
-		$this->idMetaToStateIdLookupCache = null;
-		$this->paletteCache = null;
-		return $stateId;
-	}
-
 	public function generateDataFromStateId(int $networkRuntimeId) : ?BlockStateData{
 		return ($this->states[$networkRuntimeId] ?? null)?->generateStateData();
 	}
@@ -194,24 +151,6 @@ final class BlockStateDictionary{
 	 * @phpstan-return array<int, BlockStateDictionaryEntry>
 	 */
 	public function getStates() : array{ return $this->states; }
-
-	/**
-	 * Returns the block palette entries for StartGamePacket, in network runtime ID order.
-	 * Cached; invalidated when a custom state is appended.
-	 *
-	 * @return BlockPaletteEntry[]
-	 * @phpstan-return list<BlockPaletteEntry>
-	 */
-	public function getPaletteEntries() : array{
-		if($this->paletteCache === null){
-			$entries = [];
-			foreach($this->states as $state){
-				$entries[] = new BlockPaletteEntry($state->getStateName(), new CacheableNbt($state->generateStateData()->toVanillaNbt()));
-			}
-			$this->paletteCache = $entries;
-		}
-		return $this->paletteCache;
-	}
 
 	/**
 	 * @return BlockStateData[]

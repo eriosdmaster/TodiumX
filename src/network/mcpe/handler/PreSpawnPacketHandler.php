@@ -116,7 +116,7 @@ class PreSpawnPacketHandler extends PacketHandler{
 				true,
 				null,
 				new ServerTelemetryData("", "", "", ""),
-				$typeConverter->getBlockTranslator()->getBlockStateDictionary()->getPaletteEntries(),
+				[],
 				0,
 			));
 

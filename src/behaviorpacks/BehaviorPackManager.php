@@ -119,21 +119,6 @@ class BehaviorPackManager{
 	}
 
 	/**
-	 * Registers an in-memory pack generated at runtime (e.g. the custom content pack) without rescanning the disk.
-	 */
-	public function registerDynamicPack(DirectoryBehaviorPack $pack) : void{
-		$id = strtolower($pack->getPackId());
-		if(isset($this->packs[$id])){
-			$this->logger->debug("Dynamic behavior pack \"{$pack->getPackName()}\" is already registered");
-			return;
-		}
-		$this->packs[$id] = $pack;
-		$this->stack[] = $id;
-		$this->collectSettings($pack);
-		$this->logger->debug("Registered dynamic behavior pack \"{$pack->getPackName()}\" ({$pack->getPackId()})");
-	}
-
-	/**
 	 * Rescans the pack directory, replacing the currently loaded packs.
 	 *
 	 * @param mixed $stack Optional explicit stack (list of directory/file names or pack UUIDs). When empty, every

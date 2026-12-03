@@ -42,7 +42,7 @@ jobs:
         run: |
           php -dphar.readonly=0 build/server-phar.php \
             --out "$GITHUB_WORKSPACE/TodiumX.phar" \
-            --git "${GITHUB_SHA}" \
+            --git "$(git rev-parse HEAD)" \
             --build "${GITHUB_RUN_NUMBER}"
 
       - name: Verify PHAR

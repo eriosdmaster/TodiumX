@@ -8,9 +8,6 @@ end-of-support announcement and adds first-class support for **behavior packs** 
 
 * **Minecraft: Bedrock Edition 1.26.66** (protocol 2225) — see [docs/protocol-1.26.66.md](docs/protocol-1.26.66.md)
   for the exact migration status.
-* **Custom blocks & items API** — plugins register data-driven blocks and items in PHP; the server wires them
-  into the item registry, block palette, creative menu, command parser and world storage, and generates the
-  client add-on automatically. See [docs/custom-content.md](docs/custom-content.md).
 * **Behavior pack system** — discovers `.mcpack`, `.mcaddon`, `.zip` and plain directories, validates manifests,
   resolves dependencies, exposes pack settings, indexes pack content and offers packs to clients as add-ons.
   See [docs/behavior-packs.md](docs/behavior-packs.md).
@@ -101,7 +98,6 @@ Packs are validated, ordered by dependencies, offered to clients and exposed to 
 | --- | --- |
 | `src/` | Server source (PHP namespace `pocketmine`) |
 | `src/behaviorpacks/` | Behavior pack discovery, manifests, content index, script runtime hook |
-| `src/customcontent/` | Custom block/item definitions and registries (`Server::getCustomItemManager()`) |
 | `src/network/nethernet/` | NetherNet transport adapter (axolotl-pm/nethernet + ext-webrtc, in-process) |
 | `protocol/` | Vendored, patched Bedrock protocol implementation (`pocketmine/bedrock-protocol` fork) |
 | `docs/` | Behavior pack and protocol documentation |
