@@ -1,0 +1,69 @@
+#NetherNet lets Minecraft 1.26.60+ clients connect over WebRTC instead of RakNet/UDP.
+#It runs in-process using axolotl-pm/nethernet, which requires the ext-webrtc PHP extension
+#(libdatachannel bindings). If ext-webrtc is missing, NetherNet is skipped and the server keeps running.
+enabled: false
+
+#HTTP signaling endpoint: GET /v1/join and POST /v1/join/{networkId}.
+signaling:
+  bind: "0.0.0.0"
+  #Set to 0 to use server-port from server.properties.
+  port: 19132
+  max-connections: 256
+
+  #Optional built-in TLS. Prefer a reverse proxy for public servers; HTTPS avoids the client's
+  #trust-on-first-use dialog. Paths are relative to the server data directory.
+  tls:
+    certificate: ""
+    key: ""
+    passphrase: ""
+
+  #Enable when signaling is behind a reverse proxy. Only the configured header is read, and only
+  #from the listed addresses/CIDR blocks.
+  reverse-proxy:
+    enabled: false
+    header: "X-Forwarded-For"
+    trusted-ips: []
+
+identity:
+  #P-384 key used to sign SDP answers. Generated on first start; keep it stable or players
+  #will be asked to trust the server again.
+  key-file: "nethernet.key"
+  #Operator name sent in identity assertions. Empty uses the server MOTD (formatting stripped).
+  domain: ""
+
+webrtc:
+  #Public IPs advertised to clients instead of locally detected interface addresses.
+  #Needed behind 1:1 NAT (cloud VMs, home routers). Port forwarding must be 1:1.
+  advertise-addresses: []
+
+  #UDP port range for WebRTC traffic, e.g. [19132, 19140]. Empty lets the OS choose a random port
+  #for every session, which means the whole ephemeral UDP range must be open. One port is used per
+  #connected player unless ice-udp-mux is enabled.
+  port-range: []
+
+  #Share a single UDP socket for every connection. Cannot be used with TURN servers.
+  ice-udp-mux: false
+
+  #Maximum size in bytes of IP packets sent to clients (620-4144).
+  mtu: 1200
+
+  #Seconds allowed for gathering ICE candidates before a join fails.
+  gathering-timeout: 15
+
+  #Optional STUN/TURN servers for NAT traversal. Public STUN is free; TURN relays all traffic.
+  #ice-servers:
+  #  - type: stun
+  #    host: stun.cloudflare.com
+  #    port: 3478
+  #  - type: turn
+  #    host: turn.example.com
+  #    port: 3478
+  #    username: "user"
+  #    password: "password"
+
+#LAN discovery on UDP port 7551 (used by clients on the same network).
+lan:
+  enabled: true
+  #Set to a non-zero 64-bit ID to keep the same discovery identity across restarts.
+  network-id: 0
+  port: 7551

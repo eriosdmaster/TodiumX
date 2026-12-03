@@ -1,0 +1,25 @@
+#This configuration file controls the behavior packs (data-driven add-ons) loaded by your TodiumX server.
+#
+#Behavior packs can provide entities, blocks, items, recipes, loot tables, functions, structures and scripts.
+#Packs may be plain directories (useful while developing one) or .mcpack / .mcaddon / .zip archives.
+#Every pack is discovered automatically; the behavior_stack below can be used to restrict and order them.
+
+#Choose whether players must accept the behavior packs to join the server.
+#NOTE: This will do nothing if there are no behavior packs loaded.
+force_behavior_packs: false
+
+#Only load the packs listed here, in this order. Entries are directory names, archive filenames or pack UUIDs.
+#Leave this empty to load every pack found in the behavior_packs directory, ordered by their dependencies.
+behavior_stack: []
+  #Example:
+  # - my_addon
+  # - cool_mobs.mcpack
+
+#Whether script modules (@minecraft/server etc.) declared by packs may be executed.
+#TodiumX does not embed a JavaScript engine: a plugin must register a runtime through
+#Server::getScriptRuntimeManager()->setRuntime() before scripts can actually run.
+enable_scripts: false
+
+#Reject packs whose min_engine_version is newer than the server's supported version.
+#When false (default), such packs are loaded with a warning, matching the game's own behaviour.
+strict_min_engine_version: false

@@ -1,0 +1,12 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "Broken Script Pack",
+        "description": "",
+        "uuid": "99999999-9999-9999-9999-999999999999",
+        "version": [1, 0, 0]
+    },
+    "modules": [
+        { "type": "script", "uuid": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa", "version": [1, 0, 0] }
+    ]
+}

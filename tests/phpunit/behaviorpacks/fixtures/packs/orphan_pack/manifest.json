@@ -1,0 +1,15 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "Orphan Pack",
+        "description": "Depends on a pack that is not installed",
+        "uuid": "a0000000-0000-0000-0000-000000000003",
+        "version": [1, 0, 0]
+    },
+    "modules": [
+        { "type": "data", "uuid": "a0000000-0000-0000-0000-000000000013", "version": [1, 0, 0] }
+    ],
+    "dependencies": [
+        { "uuid": "a0000000-0000-0000-0000-0000000000ff", "version": [1, 0, 0] }
+    ]
+}

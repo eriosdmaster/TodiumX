@@ -1,0 +1,46 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "Script Pack",
+        "description": "Has a script module",
+        "uuid": "a0000000-0000-0000-0000-000000000004",
+        "version": [
+            1,
+            0,
+            0
+        ]
+    },
+    "modules": [
+        {
+            "type": "script",
+            "uuid": "a0000000-0000-0000-0000-000000000014",
+            "version": [
+                1,
+                0,
+                0
+            ],
+            "entry": "scripts/main.js",
+            "language": "javascript"
+        }
+    ],
+    "dependencies": [
+        {
+            "module_name": "@minecraft/server",
+            "version": "1.0.0"
+        }
+    ],
+    "settings": [
+        {
+            "type": "toggle",
+            "name": "enabled",
+            "default": false
+        },
+        {
+            "type": "dropdown",
+            "name": "modes",
+            "default": [
+                "easy"
+            ]
+        }
+    ]
+}

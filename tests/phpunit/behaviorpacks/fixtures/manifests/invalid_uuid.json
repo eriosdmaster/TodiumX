@@ -1,0 +1,12 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "Bad UUID",
+        "description": "",
+        "uuid": "not-a-uuid",
+        "version": [1, 0, 0]
+    },
+    "modules": [
+        { "type": "data", "uuid": "88888888-8888-8888-8888-888888888888", "version": [1, 0, 0] }
+    ]
+}

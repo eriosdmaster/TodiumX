@@ -1,0 +1,12 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "Base Pack",
+        "description": "Provides shared data",
+        "uuid": "a0000000-0000-0000-0000-000000000001",
+        "version": [1, 0, 0]
+    },
+    "modules": [
+        { "type": "data", "uuid": "a0000000-0000-0000-0000-000000000011", "version": [1, 0, 0] }
+    ]
+}

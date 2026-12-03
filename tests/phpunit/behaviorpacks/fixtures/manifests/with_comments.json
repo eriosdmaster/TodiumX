@@ -1,0 +1,19 @@
+// This manifest carries comments, which the game tolerates.
+{
+    "format_version": 2,
+    /* the header is required */
+    "header": {
+        "name": "Commented Pack",
+        "description": "Has comments",
+        "uuid": "55555555-5555-5555-5555-555555555555",
+        "version": "2.0.1",
+        "min_engine_version": [1, 21, 0]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "66666666-6666-6666-6666-666666666666",
+            "version": [2, 0, 1]
+        }
+    ]
+}
