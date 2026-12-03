@@ -23,6 +23,10 @@ env:
   BUILD_SCRIPTS_REF: stable
   MUSL_CROSS_MAKE_VERSION: 43fcb1e63786b96add78f89d7454709ae0159fa0
   PHP_VERSION: ${{ github.event.inputs.php-version || '8.2' }}
+  # ext-webrtc (necessária para o NetherNet) e a libdatachannel que ela usa
+  EXT_WEBRTC_REPO: axolotl-pm/ext-webrtc
+  EXT_WEBRTC_REF: master
+  LIBDATACHANNEL_VERSION: v0.24.5
 
 jobs:
   linux-x86_64:
@@ -50,12 +54,52 @@ jobs:
       - name: Compilar PHP
         run: |
           set -ex
-          ./compile.sh -t linux64 -j "$(nproc)" -g -P 5 -c ./download_cache -z "$PHP_VERSION"
+          ./compile.sh -t linux64 -n -j "$(nproc)" -g -P 5 -c ./download_cache -z "$PHP_VERSION"
+
+      - name: Compilar ext-webrtc (NetherNet)
+        run: |
+          set -ex
+          PHP_DIR="$PWD/bin/php7"
+          sudo apt-get install -y cmake
+
+          # 1) libdatachannel estática (PIC) usando o OpenSSL que o próprio PHP já compilou
+          git clone --depth=1 --recursive -b "$LIBDATACHANNEL_VERSION" https://github.com/paullouisageneau/libdatachannel.git
+          cmake -S libdatachannel -B libdatachannel/build \
+            -DCMAKE_BUILD_TYPE=Release \
+            -DCMAKE_INSTALL_PREFIX="$PWD/ldc-install" \
+            -DBUILD_SHARED_LIBS=OFF -DCMAKE_POSITION_INDEPENDENT_CODE=ON \
+            -DOPENSSL_ROOT_DIR="$PHP_DIR" -DOPENSSL_USE_STATIC_LIBS=ON \
+            -DNO_EXAMPLES=ON -DNO_TESTS=ON -DNO_MEDIA=ON
+          cmake --build libdatachannel/build --parallel "$(nproc)"
+          cmake --install libdatachannel/build
+
+          # 2) extensão PHP (módulo compartilhado, ZTS igual ao binário)
+          git clone --depth=1 -b "$EXT_WEBRTC_REF" "https://github.com/${EXT_WEBRTC_REPO}.git" ext-webrtc
+          # PHP 8.3+: o header usa "try" como nome de parâmetro, o que quebra em C++
+          grep -rl "bool try)" "$PHP_DIR/include" 2>/dev/null | xargs -r sed -i 's/bool try)/bool try_)/'
+          cd ext-webrtc
+          "$PHP_DIR/bin/phpize"
+          ./configure --enable-webrtc \
+            --with-php-config="$PHP_DIR/bin/php-config" \
+            --with-libdatachannel="$GITHUB_WORKSPACE/ldc-install" \
+            LDFLAGS="-L$PHP_DIR/lib -Wl,--exclude-libs,ALL" \
+            LIBS="-lssl -lcrypto -ldl -lpthread"
+          make -j"$(nproc)"
+          EXT_DIR="$("$PHP_DIR/bin/php-config" --extension-dir)"
+          mkdir -p "$EXT_DIR"
+          cp modules/webrtc.so "$EXT_DIR/"
+          cd ..
+          echo "extension=webrtc.so" >> "$PHP_DIR/bin/php.ini"
+
+          # 3) limpeza igual à do compile.sh (já que usamos -n)
+          rm -rf "$PHP_DIR/include" "$PHP_DIR/lib/"*.a "$PHP_DIR/lib/"*.la "$PHP_DIR/man" "$PHP_DIR/share/man" "$PHP_DIR/php" "$PHP_DIR/misc"
+          rm -f "$PHP_DIR/bin/curl"* "$PHP_DIR/bin/c_rehash"* "$PHP_DIR/bin/openssl"*
 
       - name: Testar binário
         run: |
           ./bin/php7/bin/php -v
           ./bin/php7/bin/php -m
+          ./bin/php7/bin/php -r 'exit(extension_loaded("webrtc") && class_exists("pmmp\\webrtc\\PeerConnection") ? 0 : 1);'
 
       - name: Empacotar
         run: tar -czf "PHP-${PHP_VERSION}-Linux-x86_64-TodiumX.tar.gz" bin
@@ -95,12 +139,52 @@ jobs:
         run: |
           set -ex
           # Sem -t: o script detecta aarch64 e não força flags x86
-          ./compile.sh -j "$(nproc)" -g -P 5 -c ./download_cache -z "$PHP_VERSION"
+          ./compile.sh -n -j "$(nproc)" -g -P 5 -c ./download_cache -z "$PHP_VERSION"
+
+      - name: Compilar ext-webrtc (NetherNet)
+        run: |
+          set -ex
+          PHP_DIR="$PWD/bin/php7"
+          sudo apt-get install -y cmake
+
+          # 1) libdatachannel estática (PIC) usando o OpenSSL que o próprio PHP já compilou
+          git clone --depth=1 --recursive -b "$LIBDATACHANNEL_VERSION" https://github.com/paullouisageneau/libdatachannel.git
+          cmake -S libdatachannel -B libdatachannel/build \
+            -DCMAKE_BUILD_TYPE=Release \
+            -DCMAKE_INSTALL_PREFIX="$PWD/ldc-install" \
+            -DBUILD_SHARED_LIBS=OFF -DCMAKE_POSITION_INDEPENDENT_CODE=ON \
+            -DOPENSSL_ROOT_DIR="$PHP_DIR" -DOPENSSL_USE_STATIC_LIBS=ON \
+            -DNO_EXAMPLES=ON -DNO_TESTS=ON -DNO_MEDIA=ON
+          cmake --build libdatachannel/build --parallel "$(nproc)"
+          cmake --install libdatachannel/build
+
+          # 2) extensão PHP (módulo compartilhado, ZTS igual ao binário)
+          git clone --depth=1 -b "$EXT_WEBRTC_REF" "https://github.com/${EXT_WEBRTC_REPO}.git" ext-webrtc
+          # PHP 8.3+: o header usa "try" como nome de parâmetro, o que quebra em C++
+          grep -rl "bool try)" "$PHP_DIR/include" 2>/dev/null | xargs -r sed -i 's/bool try)/bool try_)/'
+          cd ext-webrtc
+          "$PHP_DIR/bin/phpize"
+          ./configure --enable-webrtc \
+            --with-php-config="$PHP_DIR/bin/php-config" \
+            --with-libdatachannel="$GITHUB_WORKSPACE/ldc-install" \
+            LDFLAGS="-L$PHP_DIR/lib -Wl,--exclude-libs,ALL" \
+            LIBS="-lssl -lcrypto -ldl -lpthread"
+          make -j"$(nproc)"
+          EXT_DIR="$("$PHP_DIR/bin/php-config" --extension-dir)"
+          mkdir -p "$EXT_DIR"
+          cp modules/webrtc.so "$EXT_DIR/"
+          cd ..
+          echo "extension=webrtc.so" >> "$PHP_DIR/bin/php.ini"
+
+          # 3) limpeza igual à do compile.sh (já que usamos -n)
+          rm -rf "$PHP_DIR/include" "$PHP_DIR/lib/"*.a "$PHP_DIR/lib/"*.la "$PHP_DIR/man" "$PHP_DIR/share/man" "$PHP_DIR/php" "$PHP_DIR/misc"
+          rm -f "$PHP_DIR/bin/curl"* "$PHP_DIR/bin/c_rehash"* "$PHP_DIR/bin/openssl"*
 
       - name: Testar binário
         run: |
           ./bin/php7/bin/php -v
           ./bin/php7/bin/php -m
+          ./bin/php7/bin/php -r 'exit(extension_loaded("webrtc") && class_exists("pmmp\\webrtc\\PeerConnection") ? 0 : 1);'
 
       - name: Empacotar
         run: tar -czf "PHP-${PHP_VERSION}-Linux-arm64-TodiumX.tar.gz" bin
