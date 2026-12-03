@@ -1,0 +1,69 @@
+name: Build TodiumX.phar
+
+on:
+  push:
+    branches: [ "**" ]
+    tags: [ "v*" ]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.2"
+          tools: composer:v2
+          extensions: phar, zlib, mbstring, curl, json, openssl, zip, sockets
+          ini-values: phar.readonly=0
+          coverage: none
+
+      - name: Cache Composer
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/composer
+          key: composer-${{ hashFiles('composer.lock') }}
+          restore-keys: composer-
+
+      - name: Install dependencies (no-dev, optimized)
+        run: composer install --no-dev --classmap-authoritative --ignore-platform-reqs --no-interaction --prefer-dist
+
+      - name: Build TodiumX.phar
+        run: |
+          php -dphar.readonly=0 build/server-phar.php \
+            --out "$GITHUB_WORKSPACE/TodiumX.phar" \
+            --git "${GITHUB_SHA}" \
+            --build "${GITHUB_RUN_NUMBER}"
+
+      - name: Verify PHAR
+        run: |
+          ls -lh TodiumX.phar
+          php -r '$p = new Phar("TodiumX.phar"); echo "Arquivos: " . count($p) . PHP_EOL; echo "Metadata: " . json_encode($p->getMetadata()) . PHP_EOL;'
+          sha256sum TodiumX.phar | tee TodiumX.phar.sha256
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: TodiumX-phar
+          path: |
+            TodiumX.phar
+            TodiumX.phar.sha256
+          if-no-files-found: error
+
+      - name: Publish GitHub Release (tags v*)
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            TodiumX.phar
+            TodiumX.phar.sha256

@@ -49,6 +49,25 @@ final class ItemTypeDictionary{
 		return $this->itemTypes;
 	}
 
+	/**
+	 * Registers an additional item type at runtime (used for server-defined custom items).
+	 *
+	 * @throws \InvalidArgumentException if the identifier or numeric ID is already taken
+	 */
+	public function addEntry(ItemTypeEntry $entry) : void{
+		$stringId = $entry->getStringId();
+		$numericId = $entry->getNumericId();
+		if(isset($this->stringToIntMap[$stringId])){
+			throw new \InvalidArgumentException("Item identifier \"$stringId\" is already registered");
+		}
+		if(isset($this->intToStringIdMap[$numericId])){
+			throw new \InvalidArgumentException("Item numeric ID $numericId is already registered");
+		}
+		$this->itemTypes[] = $entry;
+		$this->stringToIntMap[$stringId] = $numericId;
+		$this->intToStringIdMap[$numericId] = $stringId;
+	}
+
 	public function fromStringId(string $stringId) : int{
 		if(!array_key_exists($stringId, $this->stringToIntMap)){
 			throw new \InvalidArgumentException("Unmapped string ID \"$stringId\"");

@@ -1,0 +1,196 @@
+name: Build PHP binary (TodiumX)
+
+on:
+  workflow_dispatch:
+    inputs:
+      php-version:
+        description: "Versão base do PHP (ex: 8.2, 8.3, 8.4)"
+        required: true
+        default: "8.2"
+      release:
+        description: "Publicar numa GitHub Release"
+        type: boolean
+        default: false
+  push:
+    tags: [ "php-*" ]
+
+permissions:
+  contents: write
+
+env:
+  # Compila.sh oficial da PMMP (gera o PHP com pmmpthread, leveldb, chunkutils2, etc.)
+  BUILD_SCRIPTS_REPO: pmmp/php-build-scripts
+  BUILD_SCRIPTS_REF: stable
+  MUSL_CROSS_MAKE_VERSION: 43fcb1e63786b96add78f89d7454709ae0159fa0
+  PHP_VERSION: ${{ github.event.inputs.php-version || '8.2' }}
+
+jobs:
+  linux-x86_64:
+    name: Linux x86_64
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Checkout scripts de build
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ env.BUILD_SCRIPTS_REPO }}
+          ref: ${{ env.BUILD_SCRIPTS_REF }}
+
+      - name: Instalar dependências
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y make autoconf automake libtool libtool-bin m4 wget libc-bin gzip bzip2 bison g++ git re2c
+
+      - name: Cache de downloads
+        uses: actions/cache@v4
+        with:
+          path: ./download_cache
+          key: php-dl-cache-${{ hashFiles('./compile.sh') }}
+          restore-keys: php-dl-cache-
+
+      - name: Compilar PHP
+        run: |
+          set -ex
+          ./compile.sh -t linux64 -j "$(nproc)" -g -P 5 -c ./download_cache -z "$PHP_VERSION"
+
+      - name: Testar binário
+        run: |
+          ./bin/php7/bin/php -v
+          ./bin/php7/bin/php -m
+
+      - name: Empacotar
+        run: tar -czf "PHP-${PHP_VERSION}-Linux-x86_64-TodiumX.tar.gz" bin
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: PHP-${{ env.PHP_VERSION }}-Linux-x86_64
+          path: |
+            PHP-*-Linux-x86_64-TodiumX.tar.gz
+            install.log
+          if-no-files-found: error
+
+  linux-arm64:
+    name: Linux arm64 (Raspberry Pi / ARM)
+    runs-on: ubuntu-22.04-arm
+    steps:
+      - name: Checkout scripts de build
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ env.BUILD_SCRIPTS_REPO }}
+          ref: ${{ env.BUILD_SCRIPTS_REF }}
+
+      - name: Instalar dependências
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y make autoconf automake libtool libtool-bin m4 wget libc-bin gzip bzip2 bison g++ git re2c
+
+      - name: Cache de downloads
+        uses: actions/cache@v4
+        with:
+          path: ./download_cache
+          key: php-dl-cache-arm64-${{ hashFiles('./compile.sh') }}
+          restore-keys: php-dl-cache-arm64-
+
+      - name: Compilar PHP (nativo aarch64)
+        run: |
+          set -ex
+          # Sem -t: o script detecta aarch64 e não força flags x86
+          ./compile.sh -j "$(nproc)" -g -P 5 -c ./download_cache -z "$PHP_VERSION"
+
+      - name: Testar binário
+        run: |
+          ./bin/php7/bin/php -v
+          ./bin/php7/bin/php -m
+
+      - name: Empacotar
+        run: tar -czf "PHP-${PHP_VERSION}-Linux-arm64-TodiumX.tar.gz" bin
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: PHP-${{ env.PHP_VERSION }}-Linux-arm64
+          path: |
+            PHP-*-Linux-arm64-TodiumX.tar.gz
+            install.log
+          if-no-files-found: error
+
+  android-arm64:
+    name: Android arm64 (Termux)
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Checkout scripts de build
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ env.BUILD_SCRIPTS_REPO }}
+          ref: ${{ env.BUILD_SCRIPTS_REF }}
+
+      - name: Instalar dependências
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y make autoconf automake libtool libtool-bin m4 wget libc-bin gzip bzip2 bison g++ git re2c
+
+      - name: Cache de downloads
+        uses: actions/cache@v4
+        with:
+          path: ./download_cache
+          key: php-dl-cache-android-${{ hashFiles('./compile.sh') }}
+          restore-keys: php-dl-cache-android-
+
+      - name: Cache do compilador cruzado
+        id: compiler-cache
+        uses: actions/cache@v4
+        with:
+          path: ${{ github.workspace }}/compiler
+          key: musl-cross-make-${{ env.MUSL_CROSS_MAKE_VERSION }}
+
+      - name: Checkout musl-cross-make
+        if: steps.compiler-cache.outputs.cache-hit != 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: pmmp/musl-cross-make
+          path: musl-cross-make
+          ref: ${{ env.MUSL_CROSS_MAKE_VERSION }}
+
+      - name: Compilar toolchain aarch64-musl
+        if: steps.compiler-cache.outputs.cache-hit != 'true'
+        working-directory: musl-cross-make
+        run: |
+          echo "TARGET = aarch64-linux-musl" > config.mak
+          make -j"$(nproc)"
+          make install
+          mv ./output "${{ github.workspace }}/compiler"
+
+      - name: Compilar PHP (cross-compile)
+        run: |
+          export PATH="${{ github.workspace }}/compiler/bin:$PATH"
+          set -ex
+          ./compile.sh -t android-aarch64 -x -j "$(nproc)" -g -P 5 -c ./download_cache -z "$PHP_VERSION"
+
+      - name: Empacotar
+        run: tar -czf "PHP-${PHP_VERSION}-Android-arm64-TodiumX.tar.gz" bin
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: PHP-${{ env.PHP_VERSION }}-Android-arm64
+          path: |
+            PHP-*-Android-arm64-TodiumX.tar.gz
+            install.log
+          if-no-files-found: error
+
+  release:
+    name: Publicar Release
+    needs: [linux-x86_64, linux-arm64, android-arm64]
+    runs-on: ubuntu-22.04
+    if: startsWith(github.ref, 'refs/tags/php-') || github.event.inputs.release == 'true'
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name || format('php-{0}-build-{1}', env.PHP_VERSION, github.run_number) }}
+          name: PHP ${{ env.PHP_VERSION }} (build ${{ github.run_number }})
+          files: dist/*.tar.gz
