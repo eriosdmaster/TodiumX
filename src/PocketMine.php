@@ -268,10 +268,7 @@ JIT_WARNING
 		}
 		require_once($bootstrap);
 
-		//o pacote raiz deste fork se chama todiumx/todiumx (o nome original pocketmine/pocketmine-mp não existe aqui)
-		$composerGitHash = InstalledVersions::isInstalled('todiumx/todiumx') ?
-			InstalledVersions::getReference('todiumx/todiumx') :
-			null;
+		$composerGitHash = InstalledVersions::getReference('pocketmine/pocketmine-mp');
 		if($composerGitHash !== null){
 			//we can't verify dependency versions if we were installed without using git
 			$currentGitHash = explode("-", VersionInfo::GIT_HASH(), 2)[0];

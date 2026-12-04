@@ -16,9 +16,9 @@ behavior_stack: []
   # - cool_mobs.mcpack
 
 #Whether script modules (@minecraft/server etc.) declared by packs may be executed.
-#TodiumX does not embed a JavaScript engine: a plugin must register a runtime through
-#Server::getScriptRuntimeManager()->setRuntime() before scripts can actually run.
-enable_scripts: false
+#Scripts run in-process through the embedded QuickJS engine (bin/quickjs); set to false to
+#ignore pack scripts entirely.
+enable_scripts: true
 
 #Reject packs whose min_engine_version is newer than the server's supported version.
 #When false (default), such packs are loaded with a warning, matching the game's own behaviour.

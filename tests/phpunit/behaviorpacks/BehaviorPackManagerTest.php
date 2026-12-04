@@ -91,13 +91,25 @@ class BehaviorPackManagerTest extends TestCase{
 		self::assertArrayHasKey("a0000000-0000-0000-0000-000000000003", $manager->getUnresolvedDependencies());
 	}
 
-	public function testScriptsAreDetectedButNotExecuted() : void{
+	public function testScriptsAreDetectedAndEnabledByDefault() : void{
 		$this->installPacks("script_pack");
 		$manager = $this->manager();
 
 		self::assertTrue($manager->hasScripts());
 		self::assertCount(1, $manager->getScriptPacks());
 		self::assertSame("a0000000-0000-0000-0000-000000000004", $manager->getScriptPacks()[0]->getPackId());
+		self::assertTrue($manager->scriptsEnabled());
+	}
+
+	public function testScriptsCanBeDisabledByConfig() : void{
+		$this->installPacks("script_pack");
+		\pocketmine\utils\Filesystem::safeFilePutContents(
+			$this->tmpDir . "/behavior_packs.yml",
+			"enable_scripts: false\n"
+		);
+		$manager = $this->manager();
+
+		self::assertTrue($manager->hasScripts());
 		self::assertFalse($manager->scriptsEnabled());
 	}
 

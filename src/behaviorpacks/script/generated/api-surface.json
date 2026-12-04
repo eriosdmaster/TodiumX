@@ -1,0 +1,6041 @@
+{
+    "generatedFrom": "index.d.ts",
+    "enums": {
+        "AimAssistTargetMode": [
+            0,
+            1
+        ],
+        "BlockComponentTypes": [
+            0,
+            1
+        ],
+        "BlockPistonState": [
+            0,
+            1
+        ],
+        "BlockVolumeIntersection": [
+            0,
+            1
+        ],
+        "BookErrorReason": [
+            0,
+            1
+        ],
+        "ButtonState": [
+            0,
+            1
+        ],
+        "CameraShakeType": [
+            0,
+            1
+        ],
+        "CloneMode": [
+            0,
+            1
+        ],
+        "CommandPermissionLevel": [
+            0,
+            1
+        ],
+        "ContainerRulesErrorReason": [
+            0,
+            1
+        ],
+        "ControlScheme": [
+            0,
+            1
+        ],
+        "CustomCommandErrorReason": [
+            0,
+            1
+        ],
+        "CustomCommandParamType": [
+            0,
+            1
+        ],
+        "CustomCommandSource": [
+            0,
+            1
+        ],
+        "CustomCommandStatus": [
+            0,
+            1
+        ],
+        "CustomComponentNameErrorReason": [
+            0,
+            1
+        ],
+        "Difficulty": [
+            0,
+            1
+        ],
+        "Direction": [
+            0,
+            1
+        ],
+        "DisplaySlotId": [
+            0,
+            1
+        ],
+        "DyeColor": [
+            0,
+            1
+        ],
+        "EasingType": [
+            0,
+            1
+        ],
+        "EnchantmentSlot": [
+            0,
+            1
+        ],
+        "EntityAttachPoint": [
+            0,
+            1
+        ],
+        "EntityComponentTypes": [
+            0,
+            1
+        ],
+        "EntityDamageCause": [
+            0,
+            1
+        ],
+        "EntityHealCause": [
+            0,
+            1
+        ],
+        "EntityInitializationCause": [
+            0,
+            1
+        ],
+        "EntitySwingSource": [
+            0,
+            1
+        ],
+        "EquipmentSlot": [
+            0,
+            1
+        ],
+        "FluidType": [
+            0,
+            1
+        ],
+        "GameMode": [
+            0,
+            1
+        ],
+        "GameRule": [
+            0,
+            1
+        ],
+        "GraphicsMode": [
+            0,
+            1
+        ],
+        "HeldItemOption": [
+            0,
+            1
+        ],
+        "HudElement": [
+            0,
+            1
+        ],
+        "HudVisibility": [
+            0,
+            1
+        ],
+        "InputButton": [
+            0,
+            1
+        ],
+        "InputMode": [
+            0,
+            1
+        ],
+        "InputPermissionCategory": [
+            0,
+            1
+        ],
+        "ItemComponentTypes": [
+            0,
+            1
+        ],
+        "ItemLockMode": [
+            0,
+            1
+        ],
+        "LiquidSettings": [
+            0,
+            1
+        ],
+        "LiquidType": [
+            0,
+            1
+        ],
+        "LocatorBarErrorReason": [
+            0,
+            1
+        ],
+        "MemoryTier": [
+            0,
+            1
+        ],
+        "MoonPhase": [
+            0,
+            1
+        ],
+        "MovementType": [
+            0,
+            1
+        ],
+        "NamespaceNameErrorReason": [
+            0,
+            1
+        ],
+        "ObjectiveSortOrder": [
+            0,
+            1
+        ],
+        "PaletteColor": [
+            0,
+            1
+        ],
+        "PlatformType": [
+            0,
+            1
+        ],
+        "PlayerInventoryType": [
+            0,
+            1
+        ],
+        "PlayerPermissionLevel": [
+            0,
+            1
+        ],
+        "PlayerSplitScreenSlot": [
+            0,
+            1
+        ],
+        "PlayerWaypointsMode": [
+            0,
+            1
+        ],
+        "PoiBlockOccupancyFilter": [
+            0,
+            1
+        ],
+        "ScoreboardIdentityType": [
+            0,
+            1
+        ],
+        "ScriptEventSource": [
+            0,
+            1
+        ],
+        "SignSide": [
+            0,
+            1
+        ],
+        "StickyType": [
+            0,
+            1
+        ],
+        "StructureAnimationMode": [
+            0,
+            1
+        ],
+        "StructureMirrorAxis": [
+            0,
+            1
+        ],
+        "StructureRotation": [
+            0,
+            1
+        ],
+        "StructureSaveMode": [
+            0,
+            1
+        ],
+        "TickingAreaErrorReason": [
+            0,
+            1
+        ],
+        "TimeOfDay": [
+            0,
+            1
+        ],
+        "TintMethod": [
+            0,
+            1
+        ],
+        "WatchdogTerminateReason": [
+            0,
+            1
+        ],
+        "WaypointTexture": [
+            0,
+            1
+        ],
+        "WeatherType": [
+            0,
+            1
+        ]
+    },
+    "classes": {
+        "AimAssistCategory": {
+            "extends": null,
+            "methods": [
+                "getBlockPriorities",
+                "getBlockTagPriorities",
+                "getEntityPriorities",
+                "getEntityTypeFamilyPriorities"
+            ],
+            "props": {
+                "defaultBlockPriority": "r",
+                "defaultEntityPriority": "r",
+                "identifier": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "AimAssistCategorySettings": {
+            "extends": null,
+            "methods": [
+                "getBlockPriorities",
+                "getBlockTagPriorities",
+                "getEntityPriorities",
+                "getEntityTypeFamilyPriorities",
+                "setBlockTagPriorities",
+                "setEntityTypeFamilyPriorities"
+            ],
+            "props": {
+                "defaultBlockPriority": "rw",
+                "defaultEntityPriority": "rw",
+                "identifier": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "AimAssistPreset": {
+            "extends": null,
+            "methods": [
+                "getExcludedBlockTagTargets",
+                "getExcludedBlockTargets",
+                "getExcludedEntityTargets",
+                "getExcludedEntityTypeFamilyTargets",
+                "getItemSettings",
+                "getLiquidTargetingItems"
+            ],
+            "props": {
+                "defaultItemSettings": "r",
+                "handSettings": "r",
+                "identifier": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "AimAssistPresetSettings": {
+            "extends": null,
+            "methods": [
+                "getExcludedBlockTagTargets",
+                "getExcludedBlockTargets",
+                "getExcludedEntityTargets",
+                "getExcludedEntityTypeFamilyTargets",
+                "getItemSettings",
+                "getLiquidTargetingItems",
+                "setExcludedBlockTagTargets",
+                "setExcludedBlockTargets",
+                "setExcludedEntityTargets",
+                "setExcludedEntityTypeFamilyTargets",
+                "setItemSettings",
+                "setLiquidTargetingItems"
+            ],
+            "props": {
+                "defaultItemSettings": "rw",
+                "handSettings": "rw",
+                "identifier": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "AimAssistRegistry": {
+            "extends": null,
+            "methods": [
+                "addCategory",
+                "addPreset",
+                "getCategories",
+                "getCategory",
+                "getPreset",
+                "getPresets"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BannerPattern": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "color": "r",
+                "pattern": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BiomeType": {
+            "extends": null,
+            "methods": [
+                "getTags",
+                "hasTags"
+            ],
+            "props": {
+                "id": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BiomeTypes": {
+            "extends": null,
+            "methods": [],
+            "props": [],
+            "staticMethods": [
+                "get",
+                "getAll"
+            ],
+            "staticProps": []
+        },
+        "Block": {
+            "extends": null,
+            "methods": [
+                "above",
+                "below",
+                "bottomCenter",
+                "canBeDestroyedByLiquidSpread",
+                "canContainLiquid",
+                "canPlace",
+                "center",
+                "east",
+                "getComponent",
+                "getComponents",
+                "getItemStack",
+                "getLightLevel",
+                "getMapColor",
+                "getParts",
+                "getRedstonePower",
+                "getSkyLightLevel",
+                "getTags",
+                "hasComponent",
+                "hasScheduledNamedTick",
+                "hasTag",
+                "isLiquidBlocking",
+                "liquidCanFlowFromDirection",
+                "liquidSpreadCausesSpawn",
+                "matches",
+                "north",
+                "offset",
+                "removeScheduledNamedTick",
+                "scheduleNamedTick",
+                "setPermutation",
+                "setType",
+                "setWaterlogged",
+                "south",
+                "trySetPermutation",
+                "west"
+            ],
+            "props": {
+                "dimension": "r",
+                "isAir": "r",
+                "isLiquid": "r",
+                "isSolid": "r",
+                "isValid": "r",
+                "isWaterlogged": "r",
+                "localizationKey": "r",
+                "location": "r",
+                "permutation": "r",
+                "typeId": "r",
+                "x": "r",
+                "y": "r",
+                "z": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockBoundingBoxUtils": {
+            "extends": null,
+            "methods": [],
+            "props": [],
+            "staticMethods": [
+                "createValid",
+                "dilate",
+                "equals",
+                "expand",
+                "getCenter",
+                "getIntersection",
+                "getSpan",
+                "intersects",
+                "isInside",
+                "isValid",
+                "translate"
+            ],
+            "staticProps": []
+        },
+        "BlockComponent": {
+            "extends": "Component",
+            "methods": [],
+            "props": {
+                "block": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockComponentBlockBreakEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "blockDestructionSource": "r",
+                "brokenBlockPermutation": "r",
+                "entitySource": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockComponentBlockStateChangeEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "previousPermutation": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockComponentEntityEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "blockPermutation": "r",
+                "entitySource": "r",
+                "name": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockComponentEntityFallOnEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "entity": "r",
+                "fallDistance": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockComponentNamedTickEvent": {
+            "extends": "BlockEvent",
+            "methods": [
+                "isName"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockComponentNeighborChangedAfterEvent": {
+            "extends": "BlockEvent",
+            "methods": [
+                "getChanges"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockComponentOnPlaceEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "previousBlock": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockComponentPlayerBreakEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "brokenBlockPermutation": "r",
+                "player": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockComponentPlayerInteractEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "face": "r",
+                "faceLocation": "r",
+                "player": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockComponentPlayerPlaceBeforeEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "cancel": "rw",
+                "face": "r",
+                "permutationToPlace": "rw",
+                "player": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockComponentRandomTickEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockComponentRedstoneUpdateEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "firstUpdate": "r",
+                "powerLevel": "r",
+                "previousPowerLevel": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockComponentRegistry": {
+            "extends": null,
+            "methods": [
+                "registerCustomComponent"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockComponentStepOffEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "entity": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockComponentStepOnEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "entity": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockComponentTickEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockContainerClosedAfterEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "closeSource": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockContainerClosedAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockContainerOpenedAfterEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "openSource": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockContainerOpenedAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockCustomComponentInstance": {
+            "extends": "BlockComponent",
+            "methods": [],
+            "props": {
+                "customComponentParameters": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockDynamicPropertiesComponent": {
+            "extends": "BlockComponent",
+            "methods": [
+                "get",
+                "set",
+                "totalByteCount"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockEntityStorageComponent": {
+            "extends": "BlockComponent",
+            "methods": [
+                "getEntities",
+                "release",
+                "size",
+                "store",
+                "transfer"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockEntityStorageInfo": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "definitionId": "r",
+                "uniqueId": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "block": "r",
+                "dimension": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockExplodeAfterEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "explodedBlockPermutation": "r",
+                "source": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockExplodeAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockFluidContainerComponent": {
+            "extends": "BlockComponent",
+            "methods": [
+                "addDye",
+                "getFluidType",
+                "setFluidType",
+                "setPotion"
+            ],
+            "props": {
+                "fillLevel": "rw",
+                "fluidColor": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockInstrumentComponent": {
+            "extends": "BlockComponent",
+            "methods": [
+                "getInstrumentName",
+                "playInstrumentSound"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockInventoryComponent": {
+            "extends": "BlockComponent",
+            "methods": [],
+            "props": {
+                "container": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockLocationIterator": {
+            "extends": null,
+            "methods": [
+                "isValid",
+                "next"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockMapColorComponent": {
+            "extends": "BlockComponent",
+            "methods": [],
+            "props": {
+                "color": "r",
+                "tintedColor": "r",
+                "tintMethod": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockMovableComponent": {
+            "extends": "BlockComponent",
+            "methods": [],
+            "props": {
+                "movementType": "r",
+                "stickyType": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockPermutation": {
+            "extends": null,
+            "methods": [
+                "canBeDestroyedByLiquidSpread",
+                "canContainLiquid",
+                "getAllStates",
+                "getItemStack",
+                "getTags",
+                "hasTag",
+                "isLiquidBlocking",
+                "liquidSpreadCausesSpawn"
+            ],
+            "props": {
+                "localizationKey": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockPistonComponent": {
+            "extends": "BlockComponent",
+            "methods": [
+                "getAttachedBlocks",
+                "getAttachedBlocksLocations"
+            ],
+            "props": {
+                "isMoving": "r",
+                "state": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockPrecipitationInteractionsComponent": {
+            "extends": "BlockComponent",
+            "methods": [
+                "accumulatesSnow",
+                "isSnowLoggable",
+                "obstructsRain"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockRecipeCraftingComponent": {
+            "extends": "BlockComponent",
+            "methods": [
+                "getCraftingContext"
+            ],
+            "props": {
+                "players": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockRecipeProcessingComponent": {
+            "extends": "BlockComponent",
+            "methods": [
+                "getInputItem",
+                "getInputSlotEnabled",
+                "getOutputItem",
+                "setInputItem",
+                "setInputSlotEnabled"
+            ],
+            "props": {
+                "inputSlotCount": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockRecordPlayerComponent": {
+            "extends": "BlockComponent",
+            "methods": [
+                "ejectRecord",
+                "getRecord",
+                "isPlaying",
+                "pauseRecord",
+                "playRecord",
+                "setRecord"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockRedstoneProducerComponent": {
+            "extends": "BlockComponent",
+            "methods": [
+                "getConnectedFaces",
+                "getStronglyPoweredFace"
+            ],
+            "props": {
+                "power": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockSignComponent": {
+            "extends": "BlockComponent",
+            "methods": [
+                "getRawText",
+                "getText",
+                "getTextDyeColor",
+                "setText",
+                "setTextDyeColor",
+                "setWaxed"
+            ],
+            "props": {
+                "isWaxed": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockStates": {
+            "extends": null,
+            "methods": [],
+            "props": [],
+            "staticMethods": [
+                "get",
+                "getAll"
+            ],
+            "staticProps": []
+        },
+        "BlockStateType": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "id": "r",
+                "validValues": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockType": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "id": "r",
+                "localizationKey": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockTypes": {
+            "extends": null,
+            "methods": [],
+            "props": [],
+            "staticMethods": [
+                "get",
+                "getAll"
+            ],
+            "staticProps": []
+        },
+        "BlockVibrationPropertiesComponent": {
+            "extends": "BlockComponent",
+            "methods": [
+                "getCanDampenVibrations",
+                "getCanOccludeVibrations"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockVolume": {
+            "extends": "BlockVolumeBase",
+            "methods": [
+                "doesLocationTouchFaces",
+                "doesVolumeTouchFaces",
+                "intersects"
+            ],
+            "props": {
+                "to": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockVolumeBase": {
+            "extends": null,
+            "methods": [
+                "getBlockLocationIterator",
+                "getBoundingBox",
+                "getCapacity",
+                "getClosest",
+                "getFarthest",
+                "getMax",
+                "getMin",
+                "getSpan",
+                "isInside",
+                "translate"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ButtonPushAfterEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "source": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ButtonPushAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "Camera": {
+            "extends": null,
+            "methods": [
+                "addShake",
+                "attachToEntity",
+                "clear",
+                "fade",
+                "playAnimation",
+                "setCameraWithEase",
+                "setDefaultCamera",
+                "setFov",
+                "stopShaking"
+            ],
+            "props": {
+                "isValid": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "CarryOverBlockEntityDataFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": {
+                "dynamicProperties": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "CatmullRomSpline": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "controlPoints": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ChatSendAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "message": "r",
+                "sender": "r",
+                "targets": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ChatSendAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ChatSendBeforeEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "cancel": "rw",
+                "message": "r",
+                "sender": "r",
+                "targets": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ChatSendBeforeEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ClientSystemInfo": {
+            "extends": "SystemInfo",
+            "methods": [],
+            "props": {
+                "locale": "r",
+                "maxRenderDistance": "r",
+                "platformType": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "CommandResult": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "successCount": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "Component": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "isValid": "r",
+                "typeId": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "Container": {
+            "extends": null,
+            "methods": [
+                "addItem",
+                "clearAll",
+                "contains",
+                "find",
+                "findLast",
+                "firstEmptySlot",
+                "firstItem",
+                "getItem",
+                "getSlot",
+                "moveItem",
+                "setItem",
+                "swapItems",
+                "transferItem"
+            ],
+            "props": {
+                "containerRules": "r",
+                "emptySlotsCount": "r",
+                "isValid": "r",
+                "size": "r",
+                "weight": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ContainerSlot": {
+            "extends": null,
+            "methods": [
+                "clearDynamicProperties",
+                "getCanDestroy",
+                "getCanPlaceOn",
+                "getDynamicProperty",
+                "getDynamicPropertyIds",
+                "getDynamicPropertyTotalByteCount",
+                "getItem",
+                "getLore",
+                "getRawLore",
+                "getTags",
+                "hasItem",
+                "hasTag",
+                "isStackableWith",
+                "setCanDestroy",
+                "setCanPlaceOn",
+                "setDynamicProperties",
+                "setDynamicProperty",
+                "setItem",
+                "setLore"
+            ],
+            "props": {
+                "amount": "rw",
+                "isStackable": "r",
+                "isValid": "r",
+                "keepOnDeath": "rw",
+                "lockMode": "rw",
+                "maxAmount": "r",
+                "nameTag": "rw",
+                "typeId": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "CustomCommandOrigin": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "initiator": "r",
+                "sourceBlock": "r",
+                "sourceEntity": "r",
+                "sourceType": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "CustomCommandRegistry": {
+            "extends": null,
+            "methods": [
+                "registerEnum"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "CustomComponentParameters": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "params": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "DamagedByEntityCondition": {
+            "extends": "LootItemCondition",
+            "methods": [],
+            "props": {
+                "entityType": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "DataDrivenEntityTriggerAfterEvent": {
+            "extends": null,
+            "methods": [
+                "getModifiers"
+            ],
+            "props": {
+                "entity": "r",
+                "eventId": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "DataDrivenEntityTriggerAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "Dimension": {
+            "extends": null,
+            "methods": [
+                "containsBiomes",
+                "containsBlock",
+                "createExplosion",
+                "getBiome",
+                "getBlock",
+                "getBlockAbove",
+                "getBlockBelow",
+                "getBlockFromRay",
+                "getBlocks",
+                "getEntities",
+                "getEntitiesAtBlockLocation",
+                "getEntitiesFromRay",
+                "getGeneratedStructures",
+                "getLightLevel",
+                "getPlayers",
+                "getSkyLightLevel",
+                "getTopmostBlock",
+                "getWeather",
+                "isChunkLoaded",
+                "placeFeature",
+                "placeFeatureRule",
+                "playSound",
+                "runCommand",
+                "setBlockPermutation",
+                "setBlockType",
+                "setWeather",
+                "spawnItem",
+                "spawnParticle",
+                "spawnXp",
+                "stopAllSounds",
+                "stopSound"
+            ],
+            "props": {
+                "heightRange": "r",
+                "id": "r",
+                "localizationKey": "r",
+                "poiManager": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "DimensionRegistry": {
+            "extends": null,
+            "methods": [
+                "registerCustomDimension"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "DimensionType": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "typeId": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "DimensionTypes": {
+            "extends": null,
+            "methods": [],
+            "props": [],
+            "staticMethods": [
+                "get",
+                "getAll"
+            ],
+            "staticProps": []
+        },
+        "Effect": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "amplifier": "r",
+                "displayName": "r",
+                "duration": "r",
+                "isValid": "r",
+                "typeId": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EffectAddAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "effect": "r",
+                "entity": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EffectAddAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EffectAddBeforeEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "cancel": "rw",
+                "duration": "rw",
+                "effectType": "r",
+                "entity": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EffectAddBeforeEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EffectType": {
+            "extends": null,
+            "methods": [
+                "getName"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EffectTypes": {
+            "extends": null,
+            "methods": [],
+            "props": [],
+            "staticMethods": [
+                "get",
+                "getAll"
+            ],
+            "staticProps": []
+        },
+        "EmptyLootItem": {
+            "extends": "LootPoolEntry",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EnchantInfo": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "enchantment": "r",
+                "range": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EnchantmentType": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "id": "r",
+                "maxLevel": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EnchantmentTypes": {
+            "extends": null,
+            "methods": [],
+            "props": [],
+            "staticMethods": [
+                "get",
+                "getAll"
+            ],
+            "staticProps": []
+        },
+        "EnchantRandomEquipmentFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": {
+                "chance": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EnchantRandomlyFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": {
+                "treasure": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EnchantWithLevelsFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": {
+                "levels": "r",
+                "treasure": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "Entity": {
+            "extends": null,
+            "methods": [
+                "addEffect",
+                "addItem",
+                "addTag",
+                "applyDamage",
+                "applyImpulse",
+                "applyKnockback",
+                "clearDynamicProperties",
+                "clearVelocity",
+                "extinguishFire",
+                "getAABB",
+                "getAllBlocksStandingOn",
+                "getBlockFromViewDirection",
+                "getBlockStandingOn",
+                "getComponent",
+                "getComponents",
+                "getDynamicProperty",
+                "getDynamicPropertyIds",
+                "getDynamicPropertyTotalByteCount",
+                "getEffect",
+                "getEffects",
+                "getEntitiesFromViewDirection",
+                "getHeadLocation",
+                "getProperty",
+                "getRotation",
+                "getTags",
+                "getVelocity",
+                "getViewDirection",
+                "hasComponent",
+                "hasTag",
+                "kill",
+                "lookAt",
+                "matches",
+                "playAnimation",
+                "remove",
+                "removeEffect",
+                "removeTag",
+                "resetProperty",
+                "runCommand",
+                "setDynamicProperties",
+                "setDynamicProperty",
+                "setOnFire",
+                "setProperty",
+                "setRotation",
+                "teleport",
+                "triggerEvent",
+                "tryTeleport"
+            ],
+            "props": {
+                "dimension": "r",
+                "id": "r",
+                "isClimbing": "r",
+                "isFalling": "r",
+                "isInWater": "r",
+                "isOnGround": "r",
+                "isSleeping": "r",
+                "isSneaking": "rw",
+                "isSprinting": "r",
+                "isSwimming": "r",
+                "isValid": "r",
+                "localizationKey": "r",
+                "location": "r",
+                "nameplateDepthTested": "rw",
+                "nameplateRenderDistance": "rw",
+                "nameTag": "rw",
+                "scoreboardIdentity": "r",
+                "target": "r",
+                "typeId": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityAddRiderComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": {
+                "entityType": "r",
+                "spawnEvent": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityAgeableComponent": {
+            "extends": "EntityComponent",
+            "methods": [
+                "getDropItems",
+                "getFeedItems"
+            ],
+            "props": {
+                "duration": "r",
+                "growUp": "r",
+                "transformToItem": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityAttributeComponent": {
+            "extends": "EntityComponent",
+            "methods": [
+                "resetToDefaultValue",
+                "resetToMaxValue",
+                "resetToMinValue",
+                "setCurrentValue"
+            ],
+            "props": {
+                "currentValue": "r",
+                "defaultValue": "r",
+                "effectiveMax": "r",
+                "effectiveMin": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityBaseMovementComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": {
+                "maxTurn": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityBreathableComponent": {
+            "extends": "EntityComponent",
+            "methods": [
+                "getBreatheBlocks",
+                "getNonBreatheBlocks"
+            ],
+            "props": {
+                "airSupply": "rw",
+                "breathesAir": "r",
+                "breathesLava": "r",
+                "breathesSolids": "r",
+                "breathesWater": "r",
+                "canBreathe": "r",
+                "generatesBubbles": "r",
+                "inhaleTime": "r",
+                "suffocateTime": "r",
+                "totalSupply": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityCanClimbComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityCanFlyComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityCanPowerJumpComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityColor2Component": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": {
+                "value": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityColorComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": {
+                "value": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityComponent": {
+            "extends": "Component",
+            "methods": [],
+            "props": {
+                "entity": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityContainerClosedAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "closeSource": "r",
+                "entity": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityContainerClosedAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityContainerOpenedAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "entity": "r",
+                "openSource": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityContainerOpenedAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityDefinitionFeedItem": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "growth": "r",
+                "item": "r",
+                "resultItem": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityDieAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "damageSource": "r",
+                "deadEntity": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityDieAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityEnderInventoryComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": {
+                "container": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityEquippableComponent": {
+            "extends": "EntityComponent",
+            "methods": [
+                "getEquipment",
+                "getEquipmentSlot",
+                "setEquipment"
+            ],
+            "props": {
+                "totalArmor": "r",
+                "totalToughness": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityExhaustionComponent": {
+            "extends": "EntityAttributeComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityFireImmuneComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityFloatsInLiquidComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityFlyingSpeedComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": {
+                "value": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityFrictionModifierComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": {
+                "value": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityHasMarkVariantCondition": {
+            "extends": "LootItemCondition",
+            "methods": [],
+            "props": {
+                "value": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityHasVariantCondition": {
+            "extends": "LootItemCondition",
+            "methods": [],
+            "props": {
+                "value": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityHealableComponent": {
+            "extends": "EntityComponent",
+            "methods": [
+                "getFeedItems"
+            ],
+            "props": {
+                "forceUse": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityHealAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "healedEntity": "r",
+                "healing": "r",
+                "healSource": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityHealAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityHealBeforeEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "cancel": "rw",
+                "healedEntity": "r",
+                "healing": "rw",
+                "healSource": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityHealBeforeEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityHealSource": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "cause": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityHealthChangedAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "entity": "r",
+                "newValue": "r",
+                "oldValue": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityHealthChangedAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityHealthComponent": {
+            "extends": "EntityAttributeComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityHitBlockAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "blockFace": "r",
+                "damagingEntity": "r",
+                "hitBlock": "r",
+                "hitBlockPermutation": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityHitBlockAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityHitEntityAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "damagingEntity": "r",
+                "hitEntity": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityHitEntityAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityHungerComponent": {
+            "extends": "EntityAttributeComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityHurtAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "damage": "r",
+                "damageSource": "r",
+                "hurtEntity": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityHurtAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityHurtBeforeEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "cancel": "rw",
+                "damage": "rw",
+                "damageSource": "r",
+                "hurtEntity": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityHurtBeforeEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityInventoryComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": {
+                "additionalSlotsPerStrength": "r",
+                "canBeSiphonedFrom": "r",
+                "container": "r",
+                "containerType": "r",
+                "inventorySize": "r",
+                "restrictToOwner": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityIsBabyComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityIsChargedComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityIsChestedComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityIsDyeableComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityIsHiddenWhenInvisibleComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityIsIgnitedComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityIsIllagerCaptainComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityIsSaddledComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityIsShakingComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityIsShearedComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityIsStackableComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityIsStunnedComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityIsTamedComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": {
+                "tamedToPlayer": "r",
+                "tamedToPlayerId": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityItemComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": {
+                "itemStack": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityItemDropAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "entity": "r",
+                "items": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityItemDropAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityItemPickupAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "entity": "r",
+                "items": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityItemPickupAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityItemPickupBeforeEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "cancel": "rw",
+                "entity": "r",
+                "item": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityItemPickupBeforeEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityKilledCondition": {
+            "extends": "LootItemCondition",
+            "methods": [],
+            "props": {
+                "entityType": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityLavaMovementComponent": {
+            "extends": "EntityAttributeComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityLeashableComponent": {
+            "extends": "EntityComponent",
+            "methods": [
+                "leashTo",
+                "unleash"
+            ],
+            "props": {
+                "canBeStolen": "r",
+                "hardDistance": "r",
+                "isLeashed": "r",
+                "leashHolder": "r",
+                "leashHolderEntityId": "r",
+                "maxDistance": "r",
+                "softDistance": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityLoadAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "entity": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityLoadAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityMarkVariantComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": {
+                "value": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityMovementAmphibiousComponent": {
+            "extends": "EntityBaseMovementComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityMovementBasicComponent": {
+            "extends": "EntityBaseMovementComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityMovementComponent": {
+            "extends": "EntityAttributeComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityMovementFlyComponent": {
+            "extends": "EntityBaseMovementComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityMovementGenericComponent": {
+            "extends": "EntityBaseMovementComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityMovementGlideComponent": {
+            "extends": "EntityBaseMovementComponent",
+            "methods": [],
+            "props": {
+                "speedWhenTurning": "r",
+                "startSpeed": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityMovementHoverComponent": {
+            "extends": "EntityBaseMovementComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityMovementJumpComponent": {
+            "extends": "EntityBaseMovementComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityMovementSkipComponent": {
+            "extends": "EntityBaseMovementComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityMovementSwayComponent": {
+            "extends": "EntityBaseMovementComponent",
+            "methods": [],
+            "props": {
+                "swayAmplitude": "r",
+                "swayFrequency": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityNavigationClimbComponent": {
+            "extends": "EntityNavigationComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityNavigationComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": {
+                "avoidDamageBlocks": "r",
+                "avoidPortals": "r",
+                "avoidSun": "r",
+                "avoidWater": "r",
+                "canBreach": "r",
+                "canBreakDoors": "r",
+                "canFloat": "r",
+                "canJump": "r",
+                "canOpenDoors": "r",
+                "canOpenIronDoors": "r",
+                "canPassDoors": "r",
+                "canPathFromAir": "r",
+                "canPathOverLava": "r",
+                "canPathOverWater": "r",
+                "canSink": "r",
+                "canSwim": "r",
+                "canWalk": "r",
+                "canWalkInLava": "r",
+                "isAmphibious": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityNavigationFloatComponent": {
+            "extends": "EntityNavigationComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityNavigationFlyComponent": {
+            "extends": "EntityNavigationComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityNavigationGenericComponent": {
+            "extends": "EntityNavigationComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityNavigationHoverComponent": {
+            "extends": "EntityNavigationComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityNavigationWalkComponent": {
+            "extends": "EntityNavigationComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityNpcComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": {
+                "defaultScene": "rw",
+                "name": "rw",
+                "skinIndex": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityOnFireComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": {
+                "onFireTicksRemaining": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityProjectileComponent": {
+            "extends": "EntityComponent",
+            "methods": [
+                "shoot"
+            ],
+            "props": {
+                "airInertia": "rw",
+                "catchFireOnHurt": "rw",
+                "critParticlesOnProjectileHurt": "rw",
+                "destroyOnProjectileHurt": "rw",
+                "gravity": "rw",
+                "hitEntitySound": "rw",
+                "hitGroundSound": "rw",
+                "hitParticle": "rw",
+                "lightningStrikeOnHit": "rw",
+                "liquidInertia": "rw",
+                "onFireTime": "rw",
+                "owner": "rw",
+                "shouldBounceOnHit": "rw",
+                "stopOnHit": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityPushThroughComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": {
+                "value": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityRemoveAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "removedEntityId": "r",
+                "typeId": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityRemoveAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityRemoveBeforeEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "removedEntity": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityRemoveBeforeEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityRideableComponent": {
+            "extends": "EntityComponent",
+            "methods": [
+                "addRider",
+                "ejectRider",
+                "ejectRiders",
+                "getFamilyTypes",
+                "getRiders",
+                "getSeats"
+            ],
+            "props": {
+                "controllingSeat": "r",
+                "crouchingSkipInteract": "r",
+                "interactText": "r",
+                "passengerMaxWidth": "r",
+                "pullInEntities": "r",
+                "riderCanInteract": "r",
+                "seatCount": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityRidingComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": {
+                "entityRidingOn": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntitySaturationComponent": {
+            "extends": "EntityAttributeComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityScaleComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": {
+                "value": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntitySkinIdComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": {
+                "value": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntitySpawnAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "cause": "r",
+                "entity": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntitySpawnAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityStartSneakingAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "entity": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityStartSneakingAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityStopSneakingAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "entity": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityStopSneakingAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityStrengthComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": {
+                "max": "r",
+                "value": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityTameableComponent": {
+            "extends": "EntityComponent",
+            "methods": [
+                "tame"
+            ],
+            "props": {
+                "getTameItems": "r",
+                "isTamed": "r",
+                "probability": "r",
+                "tamedToPlayer": "r",
+                "tamedToPlayerId": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityTamedAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "entity": "r",
+                "tamingEntity": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityTamedAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityTamedBeforeEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "cancel": "rw",
+                "entity": "r",
+                "tamingEntity": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityTamedBeforeEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityTameMountComponent": {
+            "extends": "EntityComponent",
+            "methods": [
+                "tame",
+                "tameToPlayer"
+            ],
+            "props": {
+                "isTamed": "r",
+                "isTamedToPlayer": "r",
+                "tamedToPlayer": "r",
+                "tamedToPlayerId": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityType": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "id": "r",
+                "localizationKey": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityTypeFamilyComponent": {
+            "extends": "EntityComponent",
+            "methods": [
+                "getTypeFamilies",
+                "hasTypeFamily"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityTypes": {
+            "extends": null,
+            "methods": [],
+            "props": [],
+            "staticMethods": [
+                "get",
+                "getAll"
+            ],
+            "staticProps": []
+        },
+        "EntityUnderwaterMovementComponent": {
+            "extends": "EntityAttributeComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityUpgradeAfterEvent": {
+            "extends": null,
+            "methods": [
+                "getModifiers"
+            ],
+            "props": {
+                "entity": "r",
+                "upgradeId": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityUpgradeAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityVariantComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": {
+                "value": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityWantsJockeyComponent": {
+            "extends": "EntityComponent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntityWaypoint": {
+            "extends": "Waypoint",
+            "methods": [],
+            "props": {
+                "entity": "r",
+                "entityRules": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ExplorationMapFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": {
+                "destination": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ExplosionAfterEvent": {
+            "extends": null,
+            "methods": [
+                "getImpactedBlocks"
+            ],
+            "props": {
+                "dimension": "r",
+                "source": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ExplosionAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ExplosionBeforeEvent": {
+            "extends": "ExplosionAfterEvent",
+            "methods": [
+                "setImpactedBlocks"
+            ],
+            "props": {
+                "cancel": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ExplosionBeforeEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ExplosionDecayFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "FeedItem": {
+            "extends": null,
+            "methods": [
+                "getEffects"
+            ],
+            "props": {
+                "healAmount": "r",
+                "item": "r",
+                "resultItem": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "FeedItemEffect": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "amplifier": "r",
+                "chance": "r",
+                "duration": "r",
+                "name": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "FillContainerFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": {
+                "lootTable": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "FluidContainer": {
+            "extends": null,
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "FogSettings": {
+            "extends": null,
+            "methods": [
+                "getStack",
+                "getTags",
+                "pop",
+                "push",
+                "remove",
+                "setStack"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "GameRuleChangeAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "rule": "r",
+                "value": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "GameRuleChangeAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "GameRules": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "commandBlockOutput": "rw",
+                "commandBlocksEnabled": "rw",
+                "doDayLightCycle": "rw",
+                "doEntityDrops": "rw",
+                "doFireTick": "rw",
+                "doImmediateRespawn": "rw",
+                "doInsomnia": "rw",
+                "doLimitedCrafting": "rw",
+                "doMobLoot": "rw",
+                "doMobSpawning": "rw",
+                "doTileDrops": "rw",
+                "doWeatherCycle": "rw",
+                "drowningDamage": "rw",
+                "fallDamage": "rw",
+                "fireDamage": "rw",
+                "freezeDamage": "rw",
+                "functionCommandLimit": "rw",
+                "keepInventory": "rw",
+                "maxCommandChainLength": "rw",
+                "mobGriefing": "rw",
+                "naturalRegeneration": "rw",
+                "playersSleepingPercentage": "rw",
+                "playerWaypoints": "rw",
+                "projectilesCanBreakBlocks": "rw",
+                "pvp": "rw",
+                "randomTickSpeed": "rw",
+                "recipesUnlock": "rw",
+                "respawnBlocksExplode": "rw",
+                "sendCommandFeedback": "rw",
+                "showBorderEffect": "rw",
+                "showCoordinates": "rw",
+                "showDaysPlayed": "rw",
+                "showDeathMessages": "rw",
+                "showRecipeMessages": "rw",
+                "showTags": "rw",
+                "spawnRadius": "rw",
+                "tntExplodes": "rw",
+                "tntExplosionDropDecay": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "InputInfo": {
+            "extends": null,
+            "methods": [
+                "getButtonState",
+                "getMovementVector"
+            ],
+            "props": {
+                "lastInputModeUsed": "r",
+                "touchOnlyAffectsHotbar": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "IsBabyCondition": {
+            "extends": "LootItemCondition",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ISerializable": {
+            "extends": null,
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemBlockDynamicPropertiesComponent": {
+            "extends": "ItemComponent",
+            "methods": [
+                "get",
+                "set",
+                "totalByteCount"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemBookComponent": {
+            "extends": "ItemComponent",
+            "methods": [
+                "getPageContent",
+                "getRawPageContent",
+                "insertPage",
+                "removePage",
+                "setContents",
+                "setPageContent",
+                "signBook"
+            ],
+            "props": {
+                "author": "r",
+                "contents": "r",
+                "isSigned": "r",
+                "pageCount": "r",
+                "rawContents": "r",
+                "title": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemCompleteUseAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "itemStack": "r",
+                "source": "r",
+                "useDuration": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemCompleteUseAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemCompleteUseEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "itemStack": "r",
+                "source": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemComponent": {
+            "extends": "Component",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemComponentBeforeDurabilityDamageEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "attackingEntity": "r",
+                "durabilityDamage": "rw",
+                "hitEntity": "r",
+                "itemStack": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemComponentCompleteUseEvent": {
+            "extends": "ItemCompleteUseEvent",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemComponentConsumeEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "itemStack": "r",
+                "source": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemComponentHitEntityEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "attackingEntity": "r",
+                "hadEffect": "r",
+                "hitEntity": "r",
+                "itemStack": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemComponentMineBlockEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "block": "r",
+                "itemStack": "r",
+                "minedBlockPermutation": "r",
+                "source": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemComponentRegistry": {
+            "extends": null,
+            "methods": [
+                "registerCustomComponent"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemComponentUseEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "itemStack": "r",
+                "source": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemComponentUseOnEvent": {
+            "extends": "ItemUseOnEvent",
+            "methods": [],
+            "props": {
+                "source": "r",
+                "usedOnBlockPermutation": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemCompostableComponent": {
+            "extends": "ItemComponent",
+            "methods": [],
+            "props": {
+                "compostingChance": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemCooldownComponent": {
+            "extends": "ItemComponent",
+            "methods": [
+                "getCooldownTicksRemaining",
+                "isCooldownCategory",
+                "startCooldown"
+            ],
+            "props": {
+                "cooldownCategory": "r",
+                "cooldownTicks": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemCustomComponentInstance": {
+            "extends": "ItemComponent",
+            "methods": [],
+            "props": {
+                "customComponentParameters": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemDurabilityComponent": {
+            "extends": "ItemComponent",
+            "methods": [
+                "getDamageChance",
+                "getDamageChanceRange"
+            ],
+            "props": {
+                "damage": "rw",
+                "maxDurability": "r",
+                "unbreakable": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemDyeableComponent": {
+            "extends": "ItemComponent",
+            "methods": [],
+            "props": {
+                "color": "rw",
+                "defaultColor": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemEnchantableComponent": {
+            "extends": "ItemComponent",
+            "methods": [
+                "addEnchantment",
+                "addEnchantments",
+                "canAddEnchantment",
+                "getEnchantment",
+                "getEnchantments",
+                "hasEnchantment",
+                "removeAllEnchantments",
+                "removeEnchantment"
+            ],
+            "props": {
+                "slots": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemFoodComponent": {
+            "extends": "ItemComponent",
+            "methods": [],
+            "props": {
+                "canAlwaysEat": "r",
+                "nutrition": "r",
+                "saturationModifier": "r",
+                "usingConvertsTo": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemInventoryComponent": {
+            "extends": "ItemComponent",
+            "methods": [],
+            "props": {
+                "container": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemPotionComponent": {
+            "extends": "ItemComponent",
+            "methods": [],
+            "props": {
+                "potionDeliveryType": "r",
+                "potionEffectType": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemReleaseUseAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "itemStack": "r",
+                "source": "r",
+                "useDuration": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemReleaseUseAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemStack": {
+            "extends": null,
+            "methods": [
+                "clearDynamicProperties",
+                "clone",
+                "getCanDestroy",
+                "getCanPlaceOn",
+                "getComponent",
+                "getComponents",
+                "getDynamicProperty",
+                "getDynamicPropertyIds",
+                "getDynamicPropertyTotalByteCount",
+                "getLore",
+                "getRawLore",
+                "getTags",
+                "hasComponent",
+                "hasTag",
+                "isStackableWith",
+                "matches",
+                "setCanDestroy",
+                "setCanPlaceOn",
+                "setDynamicProperties",
+                "setDynamicProperty",
+                "setLore"
+            ],
+            "props": {
+                "amount": "rw",
+                "isStackable": "r",
+                "keepOnDeath": "rw",
+                "localizationKey": "r",
+                "lockMode": "rw",
+                "maxAmount": "r",
+                "nameTag": "rw",
+                "typeId": "r",
+                "weight": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemStartUseAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "itemStack": "r",
+                "source": "r",
+                "useDuration": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemStartUseAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemStartUseOnAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "block": "r",
+                "blockFace": "r",
+                "itemStack": "r",
+                "source": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemStartUseOnAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemStopUseAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "itemStack": "r",
+                "source": "r",
+                "useDuration": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemStopUseAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemStopUseOnAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "block": "r",
+                "itemStack": "r",
+                "source": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemStopUseOnAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemType": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "id": "r",
+                "localizationKey": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemTypes": {
+            "extends": null,
+            "methods": [],
+            "props": [],
+            "staticMethods": [
+                "get",
+                "getAll"
+            ],
+            "staticProps": []
+        },
+        "ItemUseAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "itemStack": "rw",
+                "source": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemUseAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemUseBeforeEvent": {
+            "extends": "ItemUseAfterEvent",
+            "methods": [],
+            "props": {
+                "cancel": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemUseBeforeEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemUseOnEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "block": "r",
+                "blockFace": "r",
+                "faceLocation": "r",
+                "itemStack": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "KilledByEntityCondition": {
+            "extends": "LootItemCondition",
+            "methods": [],
+            "props": {
+                "entityType": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "KilledByPlayerCondition": {
+            "extends": "LootItemCondition",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "KilledByPlayerOrPetsCondition": {
+            "extends": "LootItemCondition",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "LeverActionAfterEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "isPowered": "r",
+                "player": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "LeverActionAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "LinearSpline": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "controlPoints": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ListBlockVolume": {
+            "extends": "BlockVolumeBase",
+            "methods": [
+                "add",
+                "remove"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "LocationWaypoint": {
+            "extends": "Waypoint",
+            "methods": [
+                "setDimensionLocation"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "LocatorBar": {
+            "extends": null,
+            "methods": [
+                "addWaypoint",
+                "getAllWaypoints",
+                "hasWaypoint",
+                "removeAllWaypoints",
+                "removeWaypoint"
+            ],
+            "props": {
+                "count": "r",
+                "maxCount": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "LootingEnchantFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": {
+                "count": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "LootItem": {
+            "extends": "LootPoolEntry",
+            "methods": [],
+            "props": {
+                "conditions": "r",
+                "functions": "r",
+                "name": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "LootItemCondition": {
+            "extends": null,
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "LootItemFunction": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "conditions": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "LootPool": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "bonusRolls": "r",
+                "conditions": "r",
+                "entries": "r",
+                "rolls": "r",
+                "tiers": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "LootPoolEntry": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "quality": "r",
+                "subTable": "r",
+                "weight": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "LootPoolTiers": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "bonusChance": "r",
+                "bonusRolls": "r",
+                "initialRange": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "LootTable": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "path": "r",
+                "pools": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "LootTableEntry": {
+            "extends": "LootPoolEntry",
+            "methods": [],
+            "props": {
+                "lootTable": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "LootTableManager": {
+            "extends": null,
+            "methods": [
+                "generateLootFromBlock",
+                "generateLootFromBlockPermutation",
+                "generateLootFromBlockType",
+                "generateLootFromEntity",
+                "generateLootFromEntityType",
+                "generateLootFromTable",
+                "getLootTable"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "LootTableReference": {
+            "extends": "LootPoolEntry",
+            "methods": [],
+            "props": {
+                "path": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "MatchToolCondition": {
+            "extends": "LootItemCondition",
+            "methods": [],
+            "props": {
+                "count": "r",
+                "durability": "r",
+                "enchantments": "r",
+                "itemName": "r",
+                "itemTagsAll": "r",
+                "itemTagsAny": "r",
+                "itemTagsNone": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "MessageReceiveAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "id": "r",
+                "message": "r",
+                "player": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "MolangVariableMap": {
+            "extends": null,
+            "methods": [
+                "setColorRGB",
+                "setColorRGBA",
+                "setFloat",
+                "setSpeedAndDirection",
+                "setVector3"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PackSettingChangeAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "settingName": "r",
+                "settingValue": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PackSettingChangeAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PassengerOfEntityCondition": {
+            "extends": "LootItemCondition",
+            "methods": [],
+            "props": {
+                "entityType": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PistonActivateAfterEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "isExpanding": "r",
+                "piston": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PistonActivateAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "Player": {
+            "extends": "Entity",
+            "methods": [
+                "addExperience",
+                "addLevels",
+                "clearPropertyOverridesForEntity",
+                "eatItem",
+                "getAimAssist",
+                "getControlScheme",
+                "getGameMode",
+                "getItemCooldown",
+                "getPing",
+                "getSpawnPoint",
+                "getSplitScreenSlot",
+                "getTotalXp",
+                "playMusic",
+                "playSound",
+                "postClientMessage",
+                "queueMusic",
+                "removePropertyOverrideForEntity",
+                "resetLevel",
+                "sendMessage",
+                "setControlScheme",
+                "setGameMode",
+                "setPropertyOverrideForEntity",
+                "setSpawnPoint",
+                "spawnParticle",
+                "startItemCooldown",
+                "stopAllSounds",
+                "stopMusic",
+                "stopSound"
+            ],
+            "props": {
+                "camera": "r",
+                "chatDisplayName": "r",
+                "chatMessagePrefix": "rw",
+                "chatNamePrefix": "rw",
+                "chatNameSuffix": "rw",
+                "clientSystemInfo": "r",
+                "commandPermissionLevel": "rw",
+                "fogSettings": "r",
+                "graphicsMode": "r",
+                "inputInfo": "r",
+                "inputPermissions": "r",
+                "isEmoting": "r",
+                "isFlying": "r",
+                "isGliding": "r",
+                "isJumping": "r",
+                "level": "r",
+                "locatorBar": "r",
+                "name": "r",
+                "onScreenDisplay": "r",
+                "persistentId": "r",
+                "playerPermissionLevel": "r",
+                "selectedSlotIndex": "rw",
+                "totalXpNeededForNextLevel": "r",
+                "xpEarnedAtCurrentLevel": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerAimAssist": {
+            "extends": null,
+            "methods": [
+                "set"
+            ],
+            "props": {
+                "settings": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerBreakBlockAfterEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "brokenBlockPermutation": "r",
+                "itemStackAfterBreak": "r",
+                "itemStackBeforeBreak": "r",
+                "player": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerBreakBlockAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerBreakBlockBeforeEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "cancel": "rw",
+                "itemStack": "rw",
+                "player": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerBreakBlockBeforeEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerButtonInputAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "button": "r",
+                "newButtonState": "r",
+                "player": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerButtonInputAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerCancelBreakingBlockAfterEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "blockPermutation": "r",
+                "breakProgress": "r",
+                "face": "r",
+                "heldItemStack": "r",
+                "player": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerCancelBreakingBlockAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerCraftRecipeAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "block": "r",
+                "itemStack": "r",
+                "player": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerCraftRecipeAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerCursorInventoryComponent": {
+            "extends": "EntityComponent",
+            "methods": [
+                "clear"
+            ],
+            "props": {
+                "item": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerCursorItemGrabAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "item": "r",
+                "player": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerCursorItemGrabAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerCursorItemReleaseAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "item": "r",
+                "player": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerCursorItemReleaseAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerDimensionChangeAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "fromDimension": "r",
+                "fromLocation": "r",
+                "player": "r",
+                "toDimension": "r",
+                "toLocation": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerDimensionChangeAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerEmoteAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "personaPieceId": "r",
+                "player": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerEmoteAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerGameModeChangeAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "fromGameMode": "r",
+                "player": "r",
+                "toGameMode": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerGameModeChangeAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerGameModeChangeBeforeEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "cancel": "rw",
+                "fromGameMode": "r",
+                "player": "r",
+                "toGameMode": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerGameModeChangeBeforeEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerHotbarSelectedSlotChangeAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "itemStack": "r",
+                "newSlotSelected": "r",
+                "player": "r",
+                "previousSlotSelected": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerHotbarSelectedSlotChangeAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerInputModeChangeAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "newInputModeUsed": "r",
+                "player": "r",
+                "previousInputModeUsed": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerInputModeChangeAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerInputPermissionCategoryChangeAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "category": "r",
+                "enabled": "r",
+                "player": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerInputPermissionCategoryChangeAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerInputPermissions": {
+            "extends": null,
+            "methods": [
+                "isPermissionCategoryEnabled",
+                "setPermissionCategory"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerInteractWithBlockAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "beforeItemStack": "r",
+                "block": "r",
+                "blockFace": "r",
+                "faceLocation": "r",
+                "isFirstEvent": "r",
+                "itemStack": "r",
+                "player": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerInteractWithBlockAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerInteractWithBlockBeforeEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "block": "r",
+                "blockFace": "r",
+                "cancel": "rw",
+                "faceLocation": "r",
+                "isFirstEvent": "r",
+                "itemStack": "r",
+                "player": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerInteractWithBlockBeforeEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerInteractWithEntityAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "beforeItemStack": "r",
+                "itemStack": "r",
+                "player": "r",
+                "target": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerInteractWithEntityAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerInteractWithEntityBeforeEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "cancel": "rw",
+                "itemStack": "r",
+                "player": "r",
+                "target": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerInteractWithEntityBeforeEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerInventoryItemChangeAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "beforeItemStack": "r",
+                "inventoryType": "r",
+                "itemStack": "r",
+                "player": "r",
+                "slot": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerInventoryItemChangeAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerItemAttackEntityBeforeEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "aimDirection": "r",
+                "cancel": "rw",
+                "itemStack": "r",
+                "player": "r",
+                "target": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerItemAttackEntityBeforeEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerJoinAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "playerId": "r",
+                "playerName": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerJoinAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerLeaveAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "playerId": "r",
+                "playerName": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerLeaveAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerLeaveBeforeEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "player": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerLeaveBeforeEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerPlaceBlockAfterEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "player": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerPlaceBlockAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerPlaceBlockBeforeEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "cancel": "rw",
+                "face": "r",
+                "faceLocation": "r",
+                "permutationToPlace": "r",
+                "player": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerPlaceBlockBeforeEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerSpawnAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "initialSpawn": "rw",
+                "player": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerSpawnAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerStartBreakingBlockAfterEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "blockPermutation": "r",
+                "face": "r",
+                "heldItemStack": "r",
+                "player": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerStartBreakingBlockAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerSwingStartAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "heldItemStack": "r",
+                "player": "r",
+                "swingSource": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerSwingStartAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerUseNameTagAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "entityNamed": "rw",
+                "newName": "rw",
+                "player": "rw",
+                "previousName": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerUseNameTagAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlayerWaypoint": {
+            "extends": "EntityWaypoint",
+            "methods": [],
+            "props": {
+                "playerRules": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PoiBlockInstance": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "position": "r",
+                "tickets": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PoiBlockManager": {
+            "extends": null,
+            "methods": [
+                "addTemporary",
+                "at",
+                "exists",
+                "release"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PoiBlockType": {
+            "extends": null,
+            "methods": [
+                "equals",
+                "hasTag"
+            ],
+            "props": {
+                "id": "r",
+                "name": "r",
+                "tickets": "r",
+                "usableRange": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PoiManager": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "blocks": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PotionDeliveryType": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "id": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PotionEffectType": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "durationTicks": "r",
+                "id": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "Potions": {
+            "extends": null,
+            "methods": [],
+            "props": [],
+            "staticMethods": [
+                "getAllDeliveryTypes",
+                "getAllEffectTypes",
+                "getDeliveryType",
+                "getEffectType"
+            ],
+            "staticProps": []
+        },
+        "PressurePlatePopAfterEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "previousRedstonePower": "r",
+                "redstonePower": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PressurePlatePopAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PressurePlatePushAfterEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "previousRedstonePower": "r",
+                "redstonePower": "r",
+                "source": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PressurePlatePushAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PrimitiveShape": {
+            "extends": null,
+            "methods": [
+                "remove",
+                "setLocation"
+            ],
+            "props": {
+                "attachedTo": "rw",
+                "color": "rw",
+                "defaultVisibleToAll": "rw",
+                "dimension": "r",
+                "hasDuration": "r",
+                "hiddenFrom": "rw",
+                "location": "r",
+                "maximumRenderDistance": "rw",
+                "rotation": "rw",
+                "scale": "rw",
+                "timeLeft": "rw",
+                "totalTimeLeft": "r",
+                "visibleTo": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PrimitiveShapesManager": {
+            "extends": null,
+            "methods": [
+                "addText",
+                "getShapes",
+                "removeAll",
+                "removeText"
+            ],
+            "props": {
+                "maxShapes": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ProjectileHitBlockAfterEvent": {
+            "extends": null,
+            "methods": [
+                "getBlockHit"
+            ],
+            "props": {
+                "dimension": "r",
+                "hitVector": "r",
+                "location": "r",
+                "projectile": "r",
+                "source": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ProjectileHitBlockAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ProjectileHitEntityAfterEvent": {
+            "extends": null,
+            "methods": [
+                "getEntityHit"
+            ],
+            "props": {
+                "dimension": "r",
+                "hitVector": "r",
+                "location": "r",
+                "projectile": "r",
+                "source": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ProjectileHitEntityAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "RandomAuxValueFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": {
+                "values": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "RandomBlockStateFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": {
+                "blockState": "r",
+                "values": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "RandomChanceCondition": {
+            "extends": "LootItemCondition",
+            "methods": [],
+            "props": {
+                "chance": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "RandomChanceWithLootingCondition": {
+            "extends": "LootItemCondition",
+            "methods": [],
+            "props": {
+                "chance": "r",
+                "lootingMultiplier": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "RandomDifficultyChanceCondition": {
+            "extends": "LootItemCondition",
+            "methods": [],
+            "props": {
+                "chances": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "RandomDyeFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "RandomRegionalDifficultyChanceCondition": {
+            "extends": "LootItemCondition",
+            "methods": [],
+            "props": {
+                "maxChance": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "RecipeCraftingContext": {
+            "extends": null,
+            "methods": [
+                "getInputItem",
+                "getOutputItem",
+                "setInputItem",
+                "setSelectedRecipe"
+            ],
+            "props": {
+                "inputSlotCount": "r",
+                "isValid": "r",
+                "validRecipes": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "Scoreboard": {
+            "extends": null,
+            "methods": [
+                "addObjective",
+                "clearObjectiveAtDisplaySlot",
+                "getObjective",
+                "getObjectiveAtDisplaySlot",
+                "getObjectives",
+                "getParticipants",
+                "removeObjective"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ScoreboardIdentity": {
+            "extends": null,
+            "methods": [
+                "getEntity"
+            ],
+            "props": {
+                "displayName": "r",
+                "id": "r",
+                "isValid": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ScoreboardObjective": {
+            "extends": null,
+            "methods": [
+                "addScore",
+                "getParticipants",
+                "getScore",
+                "getScores",
+                "hasParticipant",
+                "removeParticipant",
+                "setScore"
+            ],
+            "props": {
+                "displayName": "r",
+                "id": "r",
+                "isValid": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ScoreboardScoreInfo": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "participant": "r",
+                "score": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ScreenDisplay": {
+            "extends": null,
+            "methods": [
+                "getHiddenHudElements",
+                "hideAllExcept",
+                "isForcedHidden",
+                "resetHudElementsVisibility",
+                "setActionBar",
+                "setHudVisibility",
+                "setTitle",
+                "updateSubtitle"
+            ],
+            "props": {
+                "isValid": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ScriptEventCommandMessageAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "id": "r",
+                "initiator": "r",
+                "message": "r",
+                "sourceBlock": "r",
+                "sourceEntity": "r",
+                "sourceType": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ScriptEventCommandMessageAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "Seat": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "lockRiderRotation": "r",
+                "maxRiderCount": "r",
+                "minRiderCount": "r",
+                "position": "r",
+                "seatRotation": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ServerMessageAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "SetArmorTrimFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": {
+                "material": "r",
+                "pattern": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "SetBannerDetailsFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": {
+                "baseColor": "r",
+                "patterns": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "SetBookContentsFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": {
+                "author": "r",
+                "pages": "r",
+                "title": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "SetDataFromColorIndexFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "SetItemCountFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": {
+                "count": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "SetItemDamageFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": {
+                "damage": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "SetItemDataFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": {
+                "data": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "SetItemLoreFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": {
+                "lore": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "SetItemNameFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": {
+                "name": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "SetOminousBottleFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": {
+                "amplifier": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "SetPotionFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": {
+                "id": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "SetSpawnEggFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": {
+                "id": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "SetStewEffectFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": {
+                "effects": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ShutdownBeforeEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ShutdownEvent": {
+            "extends": null,
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "SmeltItemFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "SoundCompletedAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "soundInstanceId": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "SoundCompletedAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "SoundDefinition": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "durationInfo": "r",
+                "musicInfo": "r",
+                "soundEventId": "r",
+                "tags": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "SoundDefinitionRegistry": {
+            "extends": null,
+            "methods": [
+                "getDefinitions"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "SoundDurationInfo": {
+            "extends": null,
+            "methods": [
+                "getPlaybackPosition"
+            ],
+            "props": {
+                "duration": "r",
+                "isActive": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "SoundInstance": {
+            "extends": null,
+            "methods": [
+                "fade",
+                "pause",
+                "resume",
+                "seekTo",
+                "setPitch",
+                "setVolume",
+                "stop"
+            ],
+            "props": {
+                "durationInfo": "r",
+                "id": "r",
+                "recipient": "r",
+                "soundEventId": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "SpecificEnchantFunction": {
+            "extends": "LootItemFunction",
+            "methods": [],
+            "props": {
+                "enchantments": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "StartupBeforeEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "StartupEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "blockComponentRegistry": "r",
+                "customCommandRegistry": "r",
+                "dimensionRegistry": "r",
+                "itemComponentRegistry": "r",
+                "worldClockRegistry": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "Structure": {
+            "extends": "ISerializable",
+            "methods": [
+                "getBlockPermutation",
+                "getIsWaterlogged",
+                "saveAs",
+                "saveToWorld",
+                "setBlockPermutation"
+            ],
+            "props": {
+                "id": "r",
+                "isValid": "r",
+                "size": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "StructureManager": {
+            "extends": null,
+            "methods": [
+                "createEmpty",
+                "delete",
+                "get",
+                "getPackStructureIds",
+                "getWorldStructureIds"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "System": {
+            "extends": null,
+            "methods": [
+                "clearJob",
+                "clearRun",
+                "run",
+                "runInterval",
+                "runJob",
+                "runTimeout",
+                "sendScriptEvent",
+                "waitTicks"
+            ],
+            "props": {
+                "afterEvents": "r",
+                "beforeEvents": "r",
+                "currentTick": "r",
+                "isEditorWorld": "r",
+                "serverSystemInfo": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "SystemAfterEvents": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "scriptEventReceive": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "SystemBeforeEvents": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "shutdown": "r",
+                "startup": "r",
+                "watchdogTerminate": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "SystemInfo": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "memoryTier": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "TargetBlockHitAfterEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "hitVector": "r",
+                "previousRedstonePower": "r",
+                "redstonePower": "r",
+                "source": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "TargetBlockHitAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "TextPrimitive": {
+            "extends": "PrimitiveShape",
+            "methods": [
+                "setText"
+            ],
+            "props": {
+                "backfaceVisible": "rw",
+                "backgroundColorOverride": "rw",
+                "depthTest": "rw",
+                "lineGapHeight": "rw",
+                "text": "r",
+                "textBackfaceVisible": "rw",
+                "useRotation": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "TickingAreaManager": {
+            "extends": null,
+            "methods": [
+                "createTickingArea",
+                "getAllTickingAreas",
+                "getTickingArea",
+                "hasCapacity",
+                "hasTickingArea",
+                "removeAllTickingAreas",
+                "removeTickingArea"
+            ],
+            "props": {
+                "chunkCount": "r",
+                "maxChunkCount": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "TimeMarker": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "name": "r",
+                "period": "r",
+                "time": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "Trigger": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "eventName": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "TripWireTripAfterEvent": {
+            "extends": "BlockEvent",
+            "methods": [],
+            "props": {
+                "isPowered": "r",
+                "sources": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "TripWireTripAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WatchdogTerminateBeforeEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "cancel": "rw",
+                "terminateReason": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WatchdogTerminateBeforeEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "Waypoint": {
+            "extends": null,
+            "methods": [
+                "getDimensionLocation",
+                "remove"
+            ],
+            "props": {
+                "color": "rw",
+                "isEnabled": "rw",
+                "isValid": "r",
+                "textureSelector": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WeatherChangeAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "dimension": "r",
+                "newWeather": "r",
+                "previousWeather": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WeatherChangeAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WeatherChangeBeforeEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "cancel": "rw",
+                "duration": "rw",
+                "newWeather": "rw",
+                "previousWeather": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WeatherChangeBeforeEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "World": {
+            "extends": null,
+            "methods": [
+                "broadcastClientMessage",
+                "clearDynamicProperties",
+                "getAbsoluteTime",
+                "getAimAssist",
+                "getAllPlayers",
+                "getClock",
+                "getDay",
+                "getDefaultSpawnLocation",
+                "getDifficulty",
+                "getDimension",
+                "getDynamicProperty",
+                "getDynamicPropertyIds",
+                "getDynamicPropertyTotalByteCount",
+                "getEntity",
+                "getLootTableManager",
+                "getMoonPhase",
+                "getPackSettings",
+                "getPlayers",
+                "getTimeOfDay",
+                "playMusic",
+                "queueMusic",
+                "sendMessage",
+                "setAbsoluteTime",
+                "setDefaultSpawnLocation",
+                "setDifficulty",
+                "setDynamicProperties",
+                "setDynamicProperty",
+                "setTimeOfDay",
+                "stopMusic"
+            ],
+            "props": {
+                "afterEvents": "r",
+                "allowCheats": "rw",
+                "beforeEvents": "r",
+                "gameRules": "r",
+                "isHardcore": "r",
+                "primitiveShapesManager": "r",
+                "scoreboard": "r",
+                "seed": "r",
+                "soundDefinitionRegistry": "r",
+                "structureManager": "r",
+                "tickingAreaManager": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldAfterEvents": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "blockContainerClosed": "r",
+                "blockContainerOpened": "r",
+                "blockExplode": "r",
+                "buttonPush": "r",
+                "chatSend": "r",
+                "dataDrivenEntityTrigger": "r",
+                "effectAdd": "r",
+                "entityContainerClosed": "r",
+                "entityContainerOpened": "r",
+                "entityDie": "r",
+                "entityHeal": "r",
+                "entityHealthChanged": "r",
+                "entityHitBlock": "r",
+                "entityHitEntity": "r",
+                "entityHurt": "r",
+                "entityItemDrop": "r",
+                "entityItemPickup": "r",
+                "entityLoad": "r",
+                "entityRemove": "r",
+                "entitySpawn": "r",
+                "entityStartSneaking": "r",
+                "entityStopSneaking": "r",
+                "entityTamed": "r",
+                "entityUpgrade": "r",
+                "explosion": "r",
+                "gameRuleChange": "r",
+                "itemCompleteUse": "r",
+                "itemReleaseUse": "r",
+                "itemStartUse": "r",
+                "itemStartUseOn": "r",
+                "itemStopUse": "r",
+                "itemStopUseOn": "r",
+                "itemUse": "r",
+                "leverAction": "r",
+                "messageReceive": "r",
+                "packSettingChange": "r",
+                "pistonActivate": "r",
+                "playerBreakBlock": "r",
+                "playerButtonInput": "r",
+                "playerCancelBreakingBlock": "r",
+                "playerCraftRecipe": "r",
+                "playerCursorItemGrab": "r",
+                "playerCursorItemRelease": "r",
+                "playerDimensionChange": "r",
+                "playerEmote": "r",
+                "playerGameModeChange": "r",
+                "playerHotbarSelectedSlotChange": "r",
+                "playerInputModeChange": "r",
+                "playerInputPermissionCategoryChange": "r",
+                "playerInteractWithBlock": "r",
+                "playerInteractWithEntity": "r",
+                "playerInventoryItemChange": "r",
+                "playerJoin": "r",
+                "playerLeave": "r",
+                "playerPlaceBlock": "r",
+                "playerSpawn": "r",
+                "playerStartBreakingBlock": "r",
+                "playerSwingStart": "r",
+                "playerUseNameTag": "r",
+                "pressurePlatePop": "r",
+                "pressurePlatePush": "r",
+                "projectileHitBlock": "r",
+                "projectileHitEntity": "r",
+                "soundCompleted": "r",
+                "targetBlockHit": "r",
+                "tripWireTrip": "r",
+                "weatherChange": "r",
+                "worldClockOnPaused": "r",
+                "worldClockOnResumed": "r",
+                "worldClockOnTimeMarker": "r",
+                "worldClockOnTimeModified": "r",
+                "worldLoad": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldBeforeEvents": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "chatSend": "r",
+                "effectAdd": "r",
+                "entityHeal": "r",
+                "entityHurt": "r",
+                "entityItemPickup": "r",
+                "entityRemove": "r",
+                "entityTamed": "r",
+                "explosion": "r",
+                "itemUse": "r",
+                "playerBreakBlock": "r",
+                "playerGameModeChange": "r",
+                "playerInteractWithBlock": "r",
+                "playerInteractWithEntity": "r",
+                "playerItemAttackEntity": "r",
+                "playerLeave": "r",
+                "playerPlaceBlock": "r",
+                "weatherChange": "r",
+                "worldClockOnRestart": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldClock": {
+            "extends": null,
+            "methods": [
+                "addTimeMarker",
+                "removeTimeMarker",
+                "rewindTo",
+                "set",
+                "skipTo"
+            ],
+            "props": {
+                "isPaused": "rw",
+                "name": "r",
+                "time": "rw",
+                "timeMarkers": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldClockOnPausedAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "clock": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldClockOnPausedAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldClockOnRestartBeforeEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "cancel": "rw",
+                "clock": "r",
+                "newTime": "rw"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldClockOnRestartBeforeEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldClockOnResumedAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "clock": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldClockOnResumedAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldClockOnTimeMarkerAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "clock": "r",
+                "timeMarker": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldClockOnTimeMarkerAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldClockOnTimeModifiedAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": {
+                "clock": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldClockOnTimeModifiedAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldClockRegistry": {
+            "extends": null,
+            "methods": [
+                "registerClock"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldLoadAfterEvent": {
+            "extends": null,
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldLoadAfterEventSignal": {
+            "extends": null,
+            "methods": [
+                "subscribe",
+                "unsubscribe"
+            ],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockCustomComponentAlreadyRegisteredError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockCustomComponentReloadNewComponentError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockCustomComponentReloadNewEventError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BlockCustomComponentReloadVersionError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BookError": {
+            "extends": "Error",
+            "methods": [],
+            "props": {
+                "reason": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "BookPageContentError": {
+            "extends": "Error",
+            "methods": [],
+            "props": {
+                "pageIndex": "r",
+                "reason": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "CommandError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ContainerRulesError": {
+            "extends": "Error",
+            "methods": [],
+            "props": {
+                "reason": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "CustomCommandError": {
+            "extends": "Error",
+            "methods": [],
+            "props": {
+                "reason": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "CustomComponentInvalidRegistryError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "CustomComponentNameError": {
+            "extends": "Error",
+            "methods": [],
+            "props": {
+                "reason": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "CustomDimensionAlreadyRegisteredError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "CustomDimensionInvalidRegistryError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "CustomDimensionNameError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "CustomDimensionReloadNewDimensionError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EnchantmentLevelOutOfBoundsError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EnchantmentTypeNotCompatibleError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EnchantmentTypeUnknownIdError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "EntitySpawnError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "FogSettingsError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "InvalidBlockComponentError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "InvalidContainerError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "InvalidContainerSlotError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "InvalidEntityComponentError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "InvalidEntityError": {
+            "extends": "Error",
+            "methods": [],
+            "props": {
+                "id": "r",
+                "type": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "InvalidItemStackError": {
+            "extends": "Error",
+            "methods": [],
+            "props": {
+                "itemType": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "InvalidIteratorError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "InvalidPotionDeliveryTypeError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "InvalidPotionEffectTypeError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "InvalidRecipeError": {
+            "extends": "Error",
+            "methods": [],
+            "props": {
+                "recipeId": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "InvalidStructureError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "InvalidWaypointError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "InvalidWaypointTextureSelectorError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemCustomComponentAlreadyRegisteredError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemCustomComponentReloadNewComponentError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemCustomComponentReloadNewEventError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "ItemCustomComponentReloadVersionError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "LocationInUnloadedChunkError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "LocationOutOfWorldBoundariesError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "LocatorBarError": {
+            "extends": "Error",
+            "methods": [],
+            "props": {
+                "reason": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "NamespaceNameError": {
+            "extends": "Error",
+            "methods": [],
+            "props": {
+                "reason": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PlaceJigsawError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "PrimitiveShapeError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "RawMessageError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "TickingAreaError": {
+            "extends": "Error",
+            "methods": [],
+            "props": {
+                "reason": "r"
+            },
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "UnloadedChunksError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldClockAddTimeMarkerError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldClockInvalidRegistryError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldClockInvalidTimeMarkerError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldClockNotFoundError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldClockRegistrationError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldClockReloadNewWorldClockError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldClockReloadTimeMarkerError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldClockRemoveMinecraftTimeMarkerError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldClockRewindError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "WorldClockTimeMarkerNotFoundError": {
+            "extends": "Error",
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        },
+        "Error": {
+            "extends": null,
+            "methods": [],
+            "props": [],
+            "staticMethods": [],
+            "staticProps": []
+        }
+    },
+    "singletons": {
+        "system": "System",
+        "world": "World"
+    }
+}

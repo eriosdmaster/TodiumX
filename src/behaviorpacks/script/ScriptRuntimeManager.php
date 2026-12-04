@@ -25,6 +25,7 @@ namespace pocketmine\behaviorpacks\script;
 
 use pocketmine\behaviorpacks\BehaviorPack;
 use pocketmine\behaviorpacks\BehaviorPackException;
+use pocketmine\behaviorpacks\script\api\ScriptApiDispatcher;
 use function count;
 use function implode;
 
@@ -132,6 +133,26 @@ final class ScriptRuntimeManager{
 
 	public function tick(int $currentTick) : void{
 		$this->runtime?->tick($currentTick);
+	}
+
+	/**
+	 * Emits a gameplay event to the script runtime (world.afterEvents.* handlers).
+	 *
+	 * @param array<string, mixed> $payload
+	 */
+	public function emitScriptEvent(string $eventName, array $payload) : void{
+		$this->runtime?->emitEvent($eventName, $payload);
+	}
+
+	/**
+	 * Returns the dispatcher behind the runtime's script API bridge, for plugins that want to register
+	 * additional API handlers without touching the generated shim.
+	 */
+	public function getApiDispatcher() : ?ScriptApiDispatcher{
+		if($this->runtime instanceof QuickJsScriptRuntime){
+			return $this->runtime->getDispatcher();
+		}
+		return null;
 	}
 
 	/**

@@ -60,3 +60,7 @@ Documentation/*
 
 #NetherNet
 nethernet.key
+
+#QuickJS engine (bundled libquickjs + shim docs)
+!bin/quickjs/
+!bin/quickjs/**

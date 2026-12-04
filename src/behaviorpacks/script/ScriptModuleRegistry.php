@@ -40,13 +40,15 @@ final class ScriptModuleRegistry{
 
 	public static function default() : self{
 		$registry = new self();
-		$registry->register("@minecraft/server", ">=1.0.0", false, "Core gameplay APIs");
-		$registry->register("@minecraft/server-ui", ">=1.0.0", false, "Form APIs");
-		$registry->register("@minecraft/server-gametest", ">=1.0.0", false, "GameTest framework");
-		$registry->register("@minecraft/server-net", ">=1.0.0", false, "HTTP APIs");
-		$registry->register("@minecraft/server-admin", ">=1.0.0", false, "Admin/secret APIs");
-		$registry->register("@minecraft/server-editor", ">=0.1.0", false, "Editor APIs");
-		$registry->register("@minecraft/server-graphics", ">=1.0.0", false, "Graphics APIs");
+		//These modules are provided as QuickJS shims (see shims/); gameplay bindings are still stubs,
+		//but the modules themselves load, which is what dependency validation reports.
+		$registry->register("@minecraft/server", ">=1.0.0", true, "Core gameplay APIs (shim: system timers, events, console)");
+		$registry->register("@minecraft/server-ui", ">=1.0.0", true, "Form APIs (shim: forms reject show())");
+		$registry->register("@minecraft/server-gametest", ">=1.0.0", true, "GameTest framework (shim)");
+		$registry->register("@minecraft/server-net", ">=1.0.0", true, "HTTP APIs (shim)");
+		$registry->register("@minecraft/server-admin", ">=1.0.0", true, "Admin/secret APIs (shim)");
+		$registry->register("@minecraft/server-editor", ">=0.1.0", true, "Editor APIs (shim)");
+		$registry->register("@minecraft/server-graphics", ">=1.0.0", true, "Graphics APIs (shim)");
 		return $registry;
 	}
 

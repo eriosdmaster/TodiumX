@@ -166,8 +166,28 @@ Packs may declare script modules:
 ]
 ```
 
-TodiumX does **not** embed a JavaScript engine. Script modules are validated (entry point exists, module
-dependencies known and supported), reported through the API, and then handed to a runtime if one is registered:
+Scripts execute in-process through an embedded **QuickJS** engine (PHP FFI bindings to `libquickjs` — no Node.js,
+no child process; see `bin/quickjs/README.md`). When `enable_scripts: true` and QuickJS is available, the engine
+is created automatically; `Server::getScriptRuntimeManager()->setRuntime()` can still inject a custom
+`ScriptRuntime` implementation instead.
+
+What the engine provides:
+
+* **ES modules** — the entry point and the pack's whole `scripts/` directory are extracted and evaluated as
+  modules, so relative imports (`./lib.js`) work;
+* **`@minecraft/*` shims** — imports of `@minecraft/server` (plus `-ui`, `-admin`, `-net`, `-gametest`,
+  `-graphics`) resolve to bundled shim modules. `system.run`/`runTimeout`/`runInterval`/`clearRun` are driven by
+  the server tick, `console.log`/`info`/`warn`/`error` are routed to the server log, event collections
+  (`world.afterEvents.*`) are subscribable stubs, and gameplay APIs throw informative errors until implemented;
+* **safety rails** — 256 MB engine memory limit, 10 s deadline per evaluation/tick (enforced with QuickJS'
+  interrupt handler), bounded promise-job draining per tick, and deterministic cleanup on shutdown.
+
+Errors are contained: a script that fails to parse, throws at load time (reported through the module evaluation
+promise, per the ES spec) or throws inside a timer callback is reported to the log and skipped; the rest of the
+pack and the server keep working.
+
+Scripts only run when `enable_scripts: true`. Two packs can never claim the same script module UUID: module
+UUIDs select script permissions, so the first pack wins and the duplicate is rejected with a warning.
 
 ```php
 use pocketmine\behaviorpacks\script\ScriptRuntime;
@@ -187,12 +207,6 @@ final class MyRuntime implements ScriptRuntime{
 
 Server::getInstance()->getScriptRuntimeManager()->setRuntime(new MyRuntime());
 ```
-
-Scripts only run when `enable_scripts: true` **and** a runtime is registered. Otherwise a warning is logged and
-the rest of the pack still works.
-
-Two packs can never claim the same script module UUID: module UUIDs select script permissions on a real
-server, so the first pack wins and the duplicate is rejected with a warning.
 
 ## Client synchronisation
 
@@ -236,6 +250,8 @@ public function onBehaviorPackLoad(BehaviorPackLoadEvent $event) : void{
 
 ## Differences from Falcon
 
-Falcon is written in C++ and executes JavaScript through an embedded engine. TodiumX mirrors its discovery,
-validation, dependency, settings and client-sync behaviour in PHP, but leaves script execution to a plugin
-runtime, because PHP has no built-in JavaScript engine.
+Falcon is written in C++ and executes JavaScript through an embedded engine with full `@minecraft/server`
+bindings. TodiumX mirrors its discovery, validation, dependency, settings and client-sync behaviour in PHP, and
+executes scripts through an embedded QuickJS engine — but gameplay bindings (entities, blocks, items, forms) are
+stubs for now, so packs that only log, schedule and use module imports work fully, while packs that manipulate
+the world will report unimplemented APIs.
